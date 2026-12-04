@@ -1,9 +1,7 @@
 
 
 # This script checks changed GRIB2_CodeFlag_.*_CodeTable_en.csv files.
-# It validates changed CodeFlag values as either:
-# - numeric values (<192 or 255 with MeaningParameterDescription_en='Missing')
-# - numeric ranges (e.g. 192-254)
+# It validates CodeFlag values against the final Missing value and local-use ranges.
 
 import re
 import sys
@@ -54,25 +52,90 @@ def get_changed_lines(changed_file):
 
     return changed_lines
 
+def split_subtables(rows):
+    """Split rows into consecutive groups sharing Title_en/SubTitle_en.
+
+    Returns a list of (first_line_number, subtitle, rows). Some files (e.g. 4.1)
+    contain several independent tables distinguished by SubTitle_en.
+    """
+    groups = []
+    previous_key = None
+    for line_number, row in enumerate(rows, start=2):
+        key = (row.get('Title_en', '').strip(), row.get('SubTitle_en', '').strip())
+        if key != previous_key:
+            groups.append((line_number, key[1], []))
+            previous_key = key
+        groups[-1][2].append(row)
+    return groups
+
+
 def validate_codeflag(file_path, table_name):
     errors = []
+    warnings = []
     with open(file_path, newline='', encoding='utf-8') as f:
-        reader = csv.DictReader(f)
-        for i, row in enumerate(reader, start=2):
-            codeflag = row.get('CodeFlag', '').strip()
-            meaning = row.get('MeaningParameterDescription_en', '').strip()
-            if re.match(r'^\d+$', codeflag):
-                value = int(codeflag)
-                if value < 192:
-                    continue
-                elif value == 255:
-                    if meaning != 'Missing':
-                        errors.append(f"{table_name} Line {i}: CodeFlag '255' must have MeaningParameterDescription_en set to 'Missing', found '{meaning}'")
-                else:
-                    errors.append(f"{table_name} Line {i}: Invalid CodeFlag value '{codeflag}'")
-            elif re.match(r'^\d+-\d+$', codeflag):
-                continue
-    return errors
+        rows = list(csv.DictReader(f))
+
+    if not rows:
+        warnings.append(f"{table_name}: Table is empty; validation skipped")
+        return errors, warnings
+
+    groups = split_subtables(rows)
+    for first_line, subtitle, group_rows in groups:
+        name = f"{table_name} [{subtitle}]" if len(groups) > 1 and subtitle else table_name
+        group_errors, group_warnings = validate_subtable(group_rows, first_line, name)
+        errors.extend(group_errors)
+        warnings.extend(group_warnings)
+    return errors, warnings
+
+
+def validate_subtable(rows, first_line, table_name):
+    errors = []
+    warnings = []
+
+    last_line = first_line + len(rows) - 1
+    meaning = rows[-1].get('MeaningParameterDescription_en', '').strip()
+    if meaning != 'Missing':
+        warnings.append(
+            f"{table_name} Line {last_line}: Last row is not marked 'Missing'; validation skipped"
+        )
+        return errors, warnings
+
+    missing_codeflag = rows[-1].get('CodeFlag', '').strip()
+    if not re.fullmatch(r'\d+', missing_codeflag):
+        errors.append(
+            f"{table_name} Line {last_line}: Missing CodeFlag must be a numeric value, found '{missing_codeflag}'"
+        )
+        return errors, warnings
+    missing_value = int(missing_codeflag)
+
+    local_use_ranges = []
+    for line_number, row in enumerate(rows[:-1], start=first_line):
+        codeflag = row.get('CodeFlag', '').strip()
+        meaning = row.get('MeaningParameterDescription_en', '').strip()
+        if meaning == 'Reserved for local use' and re.fullmatch(r'\d+-\d+', codeflag):
+            start, end = map(int, codeflag.split('-'))
+            local_use_ranges.append((line_number, start, end))
+
+    for line_number, row in enumerate(rows[:-1], start=first_line):
+        codeflag = row.get('CodeFlag', '').strip()
+        if re.fullmatch(r'\d+', codeflag):
+            start = end = int(codeflag)
+        elif re.fullmatch(r'\d+-\d+', codeflag):
+            start, end = map(int, codeflag.split('-'))
+        else:
+            errors.append(f"{table_name} Line {line_number}: Invalid CodeFlag '{codeflag}'; expected a numeric value or range")
+            continue
+
+        if start > end:
+            errors.append(f"{table_name} Line {line_number}: Invalid CodeFlag range '{codeflag}'; start must not exceed end")
+            continue
+
+        if max(start, end) >= missing_value:
+            errors.append(f"{table_name} Line {line_number}: CodeFlag '{codeflag}' must be less than Missing value '{missing_value}'")
+        for reserved_line, reserved_start, reserved_end in local_use_ranges:
+            if line_number != reserved_line and start <= reserved_end and end >= reserved_start:
+                errors.append(f"{table_name} Line {line_number}: CodeFlag '{codeflag}' overlaps range '{reserved_start}-{reserved_end}' marked 'Reserved for local use'")
+    return errors, warnings
 
 # Get changed files
 changed_files = get_changed_files()
@@ -83,11 +146,16 @@ codeTablefiles = [
 ]
 
 errors = []
+warnings = []
 for file in sorted(codeTablefiles):
     match = re.search(r'GRIB2_CodeFlag_(.*?)_CodeTable_en\.csv$', file)
     version_str = f" ({match.group(1)})" if match else ""
-    errors.extend(validate_codeflag(file, f'GRIB2_CodeFlag{version_str}'))
+    file_errors, file_warnings = validate_codeflag(file, f'GRIB2_CodeFlag{version_str}')
+    errors.extend(file_errors)
+    warnings.extend(file_warnings)
 
+for warning in warnings:
+    print(f"Warning: {warning}")
 if errors:
     for err in errors:
         print(err)
