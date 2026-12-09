@@ -135,7 +135,7 @@
 		<OctetNo>39-42</OctetNo>
 		<Contents_en>Basic angle of the initial production domain</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -145,7 +145,7 @@
 		<OctetNo>43-46</OctetNo>
 		<Contents_en>Subdivisions of basic angle used to define extreme longitudes and latitudes, and direction increments</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -155,7 +155,7 @@
 		<OctetNo>47-50</OctetNo>
 		<Contents_en>La1 - latitude of first grid point</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -185,7 +185,7 @@
 		<OctetNo>56-59</OctetNo>
 		<Contents_en>La2 - latitude of last grid point</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -195,7 +195,7 @@
 		<OctetNo>60-63</OctetNo>
 		<Contents_en>Lo2 - longitude of last grid point</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -205,7 +205,7 @@
 		<OctetNo>64-67</OctetNo>
 		<Contents_en>Di - i direction increment</Contents_en>
 		<Note_en>(see Notes 1 and 5)</Note_en>
-		<noteIDs>9,45</noteIDs>
+		<noteIDs>T9,T45</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -215,7 +215,7 @@
 		<OctetNo>68-71</OctetNo>
 		<Contents_en>Dj - j direction increment</Contents_en>
 		<Note_en>(see Notes 1 and 5)</Note_en>
-		<noteIDs>9,45</noteIDs>
+		<noteIDs>T9,T45</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -235,7 +235,7 @@
 		<OctetNo>73-nn</OctetNo>
 		<Contents_en>List of number of points along each meridian or parallel</Contents_en>
 		<Note_en>(see Notes 2, 3 and 7)</Note_en>
-		<noteIDs>4,15,124</noteIDs>
+		<noteIDs>T4,T15,T124</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -245,7 +245,7 @@
 		<OctetNo>15-72</OctetNo>
 		<Contents_en>Same as grid definition template 3.0</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -285,7 +285,7 @@
 		<OctetNo>85-nn</OctetNo>
 		<Contents_en>List of number of points along each meridian or parallel</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>4,124</noteIDs>
+		<noteIDs>T4,T124</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -295,7 +295,7 @@
 		<OctetNo>15-72</OctetNo>
 		<Contents_en>Same as grid definition template 3.0</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -335,7 +335,7 @@
 		<OctetNo>85-nn</OctetNo>
 		<Contents_en>List of number of points along each meridian or parallel</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>4,124</noteIDs>
+		<noteIDs>T4,T124</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -345,7 +345,7 @@
 		<OctetNo>15-72</OctetNo>
 		<Contents_en>Same as grid definition template 3.0</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -415,7 +415,7 @@
 		<OctetNo>97-nn</OctetNo>
 		<Contents_en>List of number of points along each meridian or parallel</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>4,124</noteIDs>
+		<noteIDs>T4,T124</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -425,7 +425,7 @@
 		<OctetNo>(ii+1)-jj</OctetNo>
 		<Contents_en>List of latitudes</Contents_en>
 		<Note_en>(see Notes 1 and 3)</Note_en>
-		<noteIDs>9,85</noteIDs>
+		<noteIDs>T9,T85</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -525,7 +525,7 @@
 		<OctetNo>39-42</OctetNo>
 		<Contents_en>Basic angle of the initial production domain</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -535,7 +535,7 @@
 		<OctetNo>43-46</OctetNo>
 		<Contents_en>Subdivisions of basic angle used to define extreme longitudes and latitudes, and direction increments</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -545,7 +545,7 @@
 		<OctetNo>47</OctetNo>
 		<Contents_en>Resolution and component flags</Contents_en>
 		<Note_en>(see Flag table 3.3 and Note 2)</Note_en>
-		<noteIDs>114</noteIDs>
+		<noteIDs>T114</noteIDs>
 		<codeTable/>
 		<flagTable>3.3</flagTable>
 		<Status>Operational</Status>
@@ -565,7 +565,7 @@
 		<OctetNo>49-ii</OctetNo>
 		<Contents_en>List of longitudes</Contents_en>
 		<Note_en>(see Notes 1 and 3)</Note_en>
-		<noteIDs>9,85</noteIDs>
+		<noteIDs>T9,T85</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -575,7 +575,7 @@
 		<OctetNo>(ii+1)-jj</OctetNo>
 		<Contents_en>List of latitudes</Contents_en>
 		<Note_en>(see Notes 1 and 3)</Note_en>
-		<noteIDs>9,26</noteIDs>
+		<noteIDs>T9,T26</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -585,7 +585,7 @@
 		<OctetNo>15-48</OctetNo>
 		<Contents_en>Same as grid definition template 3.4</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -595,7 +595,7 @@
 		<OctetNo>49-52</OctetNo>
 		<Contents_en>Latitude of the southern pole of projection</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>65</noteIDs>
+		<noteIDs>T65</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -605,7 +605,7 @@
 		<OctetNo>53-56</OctetNo>
 		<Contents_en>Longitude of the southern pole of projection</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>65</noteIDs>
+		<noteIDs>T65</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -615,7 +615,7 @@
 		<OctetNo>57-60</OctetNo>
 		<Contents_en>Angle of rotation of projection</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>65</noteIDs>
+		<noteIDs>T65</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -625,7 +625,7 @@
 		<OctetNo>61-ii</OctetNo>
 		<Contents_en>List of longitudes</Contents_en>
 		<Note_en>(see Notes 1 and 3)</Note_en>
-		<noteIDs>9,26</noteIDs>
+		<noteIDs>T9,T26</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -795,7 +795,7 @@
 		<OctetNo>61-64</OctetNo>
 		<Contents_en>Orientation of the grid, angle between i direction on the map and the Equator</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>49</noteIDs>
+		<noteIDs>T49</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -805,7 +805,7 @@
 		<OctetNo>65-68</OctetNo>
 		<Contents_en>Di - longitudinal direction grid length</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>28</noteIDs>
+		<noteIDs>T28</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -815,7 +815,7 @@
 		<OctetNo>69-72</OctetNo>
 		<Contents_en>Dj - latitudinal direction grid length</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>28</noteIDs>
+		<noteIDs>T28</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -825,7 +825,7 @@
 		<OctetNo>73-nn</OctetNo>
 		<Contents_en>List of number of points along each meridian or parallel</Contents_en>
 		<Note_en>(see Notes 4, 5 and 6)</Note_en>
-		<noteIDs>4,124,136</noteIDs>
+		<noteIDs>T4,T124,T136</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1215,7 +1215,7 @@
 		<OctetNo>47</OctetNo>
 		<Contents_en>Resolution and component flags</Contents_en>
 		<Note_en>(see Flag table 3.3 and Note 1)</Note_en>
-		<noteIDs>114</noteIDs>
+		<noteIDs>T114</noteIDs>
 		<codeTable/>
 		<flagTable>3.3</flagTable>
 		<Status>Operational</Status>
@@ -1235,7 +1235,7 @@
 		<OctetNo>52-55</OctetNo>
 		<Contents_en>LoV - orientation of the grid</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>51</noteIDs>
+		<noteIDs>T51</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1245,7 +1245,7 @@
 		<OctetNo>56-59</OctetNo>
 		<Contents_en>Dx - x-direction grid length</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>28</noteIDs>
+		<noteIDs>T28</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1255,7 +1255,7 @@
 		<OctetNo>60-63</OctetNo>
 		<Contents_en>Dy - y-direction grid length</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>28</noteIDs>
+		<noteIDs>T28</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1445,7 +1445,7 @@
 		<OctetNo>47</OctetNo>
 		<Contents_en>Resolution and component flags</Contents_en>
 		<Note_en>(see Note 3 and Flag table 3.3)</Note_en>
-		<noteIDs>114</noteIDs>
+		<noteIDs>T114</noteIDs>
 		<codeTable/>
 		<flagTable>3.3</flagTable>
 		<Status>Operational</Status>
@@ -1465,7 +1465,7 @@
 		<OctetNo>52-55</OctetNo>
 		<Contents_en>LoV - longitude of meridian parallel to y-axis along which latitude increases as the y-coordinate increases</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>51</noteIDs>
+		<noteIDs>T51</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1475,7 +1475,7 @@
 		<OctetNo>56-59</OctetNo>
 		<Contents_en>Dx - x-direction grid length</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>28</noteIDs>
+		<noteIDs>T28</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1485,7 +1485,7 @@
 		<OctetNo>60-63</OctetNo>
 		<Contents_en>Dy - y-direction grid length</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>28</noteIDs>
+		<noteIDs>T28</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1665,7 +1665,7 @@
 		<OctetNo>47</OctetNo>
 		<Contents_en>Resolution and component flags</Contents_en>
 		<Note_en>(see Note 3 and Flag table 3.3)</Note_en>
-		<noteIDs>114</noteIDs>
+		<noteIDs>T114</noteIDs>
 		<codeTable/>
 		<flagTable>3.3</flagTable>
 		<Status>Operational</Status>
@@ -1685,7 +1685,7 @@
 		<OctetNo>52-55</OctetNo>
 		<Contents_en>LoV - longitude of meridian parallel to y-axis along which latitude increases as the y-coordinate increases</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>51</noteIDs>
+		<noteIDs>T51</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1695,7 +1695,7 @@
 		<OctetNo>56-59</OctetNo>
 		<Contents_en>Dx - x-direction grid length</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>28</noteIDs>
+		<noteIDs>T28</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1705,7 +1705,7 @@
 		<OctetNo>60-63</OctetNo>
 		<Contents_en>Dy - y-direction grid length</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>28</noteIDs>
+		<noteIDs>T28</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1915,7 +1915,7 @@
 		<OctetNo>39-42</OctetNo>
 		<Contents_en>Basic angle of the initial production domain</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1925,7 +1925,7 @@
 		<OctetNo>43-46</OctetNo>
 		<Contents_en>Subdivisions of basic angle used to define extreme longitudes and latitudes, and direction increments</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1935,7 +1935,7 @@
 		<OctetNo>47-50</OctetNo>
 		<Contents_en>La1 - latitude of first grid point</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1945,7 +1945,7 @@
 		<OctetNo>51-54</OctetNo>
 		<Contents_en>Lo1 - longitude of first grid point</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1965,7 +1965,7 @@
 		<OctetNo>56-59</OctetNo>
 		<Contents_en>La2 - latitude of last grid point</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1975,7 +1975,7 @@
 		<OctetNo>60-63</OctetNo>
 		<Contents_en>Lo2 - longitude of last grid point</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1985,7 +1985,7 @@
 		<OctetNo>64-67</OctetNo>
 		<Contents_en>Di - i direction increment</Contents_en>
 		<Note_en>(see Notes 1 and 5)</Note_en>
-		<noteIDs>9,45</noteIDs>
+		<noteIDs>T9,T45</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -1995,7 +1995,7 @@
 		<OctetNo>68-71</OctetNo>
 		<Contents_en>N - number of parallels between a pole and the Equator</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>87</noteIDs>
+		<noteIDs>T87</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -2015,7 +2015,7 @@
 		<OctetNo>73-nn</OctetNo>
 		<Contents_en>List of number of points along each meridian or parallel</Contents_en>
 		<Note_en>(see Notes 4 and 6)</Note_en>
-		<noteIDs>4,124</noteIDs>
+		<noteIDs>T4,T124</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -2025,7 +2025,7 @@
 		<OctetNo>15-72</OctetNo>
 		<Contents_en>Same as grid definition template 3.40</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -2065,7 +2065,7 @@
 		<OctetNo>85-nn</OctetNo>
 		<Contents_en>List of number of points along each meridian or parallel</Contents_en>
 		<Note_en>(see Notes 4 and 5)</Note_en>
-		<noteIDs>4,124</noteIDs>
+		<noteIDs>T4,T124</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -2075,7 +2075,7 @@
 		<OctetNo>15-72</OctetNo>
 		<Contents_en>Same as grid definition template 3.40</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -2115,7 +2115,7 @@
 		<OctetNo>85-nn</OctetNo>
 		<Contents_en>List of number of points along each meridian or parallel</Contents_en>
 		<Note_en>(see Notes 4 and 5)</Note_en>
-		<noteIDs>4,124</noteIDs>
+		<noteIDs>T4,T124</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -2125,7 +2125,7 @@
 		<OctetNo>15-72</OctetNo>
 		<Contents_en>Same as grid definition template 3.40</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -2195,7 +2195,7 @@
 		<OctetNo>97-nn</OctetNo>
 		<Contents_en>List of number of points along each meridian or parallel</Contents_en>
 		<Note_en>(see Notes 5 and 6)</Note_en>
-		<noteIDs>4,124</noteIDs>
+		<noteIDs>T4,T124</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -3295,7 +3295,7 @@
 		<OctetNo>65-68</OctetNo>
 		<Contents_en>Orientation of the grid; i.e. the angle between the increasing y-axis and the meridian of the sub-satellite point in the direction of increasing latitude</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>46</noteIDs>
+		<noteIDs>T46</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -3305,7 +3305,7 @@
 		<OctetNo>69-72</OctetNo>
 		<Contents_en>Nr - altitude of the camera from the Earth's centre, measured in units of the Earth's (equatorial) radius multiplied by a scale factor of 106</Contents_en>
 		<Note_en>(see Notes 2, 4 and 5)</Note_en>
-		<noteIDs>59,22,73</noteIDs>
+		<noteIDs>T59,T22,T73</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -3465,7 +3465,7 @@
 		<OctetNo>19</OctetNo>
 		<Contents_en>Number of grid in reference (to allow annotating for Arakawa C-grid on arbitrary grid)</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>86</noteIDs>
+		<noteIDs>T86</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -3655,7 +3655,7 @@
 		<OctetNo>15-18</OctetNo>
 		<Contents_en>Nb - number of data bins along radials</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>1</noteIDs>
+		<noteIDs>T1</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -3885,7 +3885,7 @@
 		<OctetNo>56-59</OctetNo>
 		<Contents_en>Dx - x-direction grid length</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>29</noteIDs>
+		<noteIDs>T29</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -3895,7 +3895,7 @@
 		<OctetNo>60-63</OctetNo>
 		<Contents_en>Dy - y-direction grid length</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>29</noteIDs>
+		<noteIDs>T29</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -4125,7 +4125,7 @@
 		<OctetNo>35-38</OctetNo>
 		<Contents_en>Basic angle of the initial production domain</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -4135,7 +4135,7 @@
 		<OctetNo>39-42</OctetNo>
 		<Contents_en>Subdivisions of basic angle used to define extreme longitudes and latitudes</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -4145,7 +4145,7 @@
 		<OctetNo>43-46</OctetNo>
 		<Contents_en>La1 - latitude of first grid point</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -4155,7 +4155,7 @@
 		<OctetNo>47-50</OctetNo>
 		<Contents_en>Lo1 - longitude of first grid point</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -4175,7 +4175,7 @@
 		<OctetNo>52-55</OctetNo>
 		<Contents_en>La2 - latitude of last grid point</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -4185,7 +4185,7 @@
 		<OctetNo>56-59</OctetNo>
 		<Contents_en>Lo2 - longitude of last grid point</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -4345,7 +4345,7 @@
 		<OctetNo>35-38</OctetNo>
 		<Contents_en>Basic angle of the initial production domain</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -4355,7 +4355,7 @@
 		<OctetNo>39-42</OctetNo>
 		<Contents_en>Subdivisions of basic angle used to define extreme longitudes and latitudes</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -4365,7 +4365,7 @@
 		<OctetNo>43-46</OctetNo>
 		<Contents_en>La1 - latitude of first grid point</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -4375,7 +4375,7 @@
 		<OctetNo>47-50</OctetNo>
 		<Contents_en>Lo1 - longitude of first grid point</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -4395,7 +4395,7 @@
 		<OctetNo>52-55</OctetNo>
 		<Contents_en>La2 - latitude of last grid point</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -4405,7 +4405,7 @@
 		<OctetNo>56-59</OctetNo>
 		<Contents_en>Lo2 - longitude of last grid point</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>9</noteIDs>
+		<noteIDs>T9</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -4775,7 +4775,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -4925,7 +4925,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -5105,7 +5105,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -5275,7 +5275,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -5595,7 +5595,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -5905,7 +5905,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -6125,7 +6125,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -6285,7 +6285,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -6455,7 +6455,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -6485,7 +6485,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -6685,7 +6685,7 @@
 		<OctetNo>55-58</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,96</noteIDs>
+		<noteIDs>T7,T96</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -6785,7 +6785,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -6815,7 +6815,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -7085,7 +7085,7 @@
 		<OctetNo>68-71</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,95</noteIDs>
+		<noteIDs>T7,T95</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -7185,7 +7185,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -7215,7 +7215,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by previous octet</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -7425,7 +7425,7 @@
 		<OctetNo>56-59</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>7</noteIDs>
+		<noteIDs>T7</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -7525,7 +7525,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -7555,7 +7555,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -7785,7 +7785,7 @@
 		<OctetNo>58-61</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,99</noteIDs>
+		<noteIDs>T7,T99</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -7885,7 +7885,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -7915,7 +7915,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -8135,7 +8135,7 @@
 		<OctetNo>57-60</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,97</noteIDs>
+		<noteIDs>T7,T97</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -8245,7 +8245,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -8275,7 +8275,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -8635,7 +8635,7 @@
 		<OctetNo>89-92</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,109</noteIDs>
+		<noteIDs>T7,T109</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -8745,7 +8745,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -8775,7 +8775,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -9125,7 +9125,7 @@
 		<OctetNo>85-88</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,108</noteIDs>
+		<noteIDs>T7,T108</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -9205,7 +9205,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -9585,7 +9585,7 @@
 		<OctetNo>(15+10(nb-1))-(16+10(nb-1))</OctetNo>
 		<Contents_en>Satellite series of band nb (code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Deprecated</Status>
@@ -9595,7 +9595,7 @@
 		<OctetNo>(17+10(nb-1))-(18+10(nb-1))</OctetNo>
 		<Contents_en>Satellite numbers of band nb (code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Deprecated</Status>
@@ -9605,7 +9605,7 @@
 		<OctetNo>(19+10(nb-1))</OctetNo>
 		<Contents_en>Instrument types of band nb (code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Deprecated</Status>
@@ -9695,7 +9695,7 @@
 		<OctetNo>(15+11(nb-1))-(16+11(nb-1))</OctetNo>
 		<Contents_en>Satellite series of band nb (code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -9705,7 +9705,7 @@
 		<OctetNo>(17+11(nb-1))-(18+11(nb-1))</OctetNo>
 		<Contents_en>Satellite numbers of band nb (code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -9715,7 +9715,7 @@
 		<OctetNo>(19+11(nb-1))-(20+11(nb-1))</OctetNo>
 		<Contents_en>Instrument types of band nb (code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -9805,7 +9805,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -9855,7 +9855,7 @@
 		<OctetNo>(24+11(nb-1))-(25+11(nb-1))</OctetNo>
 		<Contents_en>Satellite series of band nb (Code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -9865,7 +9865,7 @@
 		<OctetNo>(26+11(nb-1))-(27+11(nb-1))</OctetNo>
 		<Contents_en>Satellite number of band nb (Code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -9875,7 +9875,7 @@
 		<OctetNo>(28+11(nb-1))-(29+11(nb-1))</OctetNo>
 		<Contents_en>Instrument types of band nb (Code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -9965,7 +9965,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -10165,7 +10165,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -10195,7 +10195,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -10425,7 +10425,7 @@
 		<OctetNo>(47+11NB+12(i-1))-(50+11NB+12(i-1))</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,98</noteIDs>
+		<noteIDs>T7,T98</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -10505,7 +10505,7 @@
 		<OctetNo>(16+11(nb-1))-(17+11(nb-1))</OctetNo>
 		<Contents_en>Satellite series of band nb (code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -10515,7 +10515,7 @@
 		<OctetNo>(18+11(nb-1))-(19+11(nb-1))</OctetNo>
 		<Contents_en>Satellite numbers of band nb (code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -10525,7 +10525,7 @@
 		<OctetNo>(20+11(nb-1))-(21+11(nb-1))</OctetNo>
 		<Contents_en>Instrument types of band nb (code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -10615,7 +10615,7 @@
 		<OctetNo>17-18</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -10775,7 +10775,7 @@
 		<OctetNo>17-18</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -10985,7 +10985,7 @@
 		<OctetNo>17-18</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -11015,7 +11015,7 @@
 		<OctetNo>21-24</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 20</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -11215,7 +11215,7 @@
 		<OctetNo>57-60</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,97</noteIDs>
+		<noteIDs>T7,T97</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -11325,7 +11325,7 @@
 		<OctetNo>17-18</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -11355,7 +11355,7 @@
 		<OctetNo>21-24</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 20</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -11585,7 +11585,7 @@
 		<OctetNo>60-63</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,100</noteIDs>
+		<noteIDs>T7,T100</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -11725,7 +11725,7 @@
 		<OctetNo>28-29</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Deprecated</Status>
@@ -11935,7 +11935,7 @@
 		<OctetNo>28-29</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -12195,7 +12195,7 @@
 		<OctetNo>28-29</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -12225,7 +12225,7 @@
 		<OctetNo>32-35</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 31</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -12425,7 +12425,7 @@
 		<OctetNo>68-71</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,104</noteIDs>
+		<noteIDs>T7,T104</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -12585,7 +12585,7 @@
 		<OctetNo>28-29</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -12615,7 +12615,7 @@
 		<OctetNo>32-35</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 31</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -12845,7 +12845,7 @@
 		<OctetNo>71-74</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,107</noteIDs>
+		<noteIDs>T7,T107</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -13035,7 +13035,7 @@
 		<OctetNo>39-40</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -13295,7 +13295,7 @@
 		<OctetNo>39-40</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -13535,7 +13535,7 @@
 		<OctetNo>28-29</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -13695,7 +13695,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -13875,7 +13875,7 @@
 		<OctetNo>11</OctetNo>
 		<Contents_en>Parameter number</Contents_en>
 		<Note_en>(see Code table 4.2 and Notes 2 and 3)</Note_en>
-		<noteIDs>60,121</noteIDs>
+		<noteIDs>T60,T121</noteIDs>
 		<codeTable>4.2</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -13885,7 +13885,7 @@
 		<OctetNo>12</OctetNo>
 		<Contents_en>Partition Table Number (PTN)</Contents_en>
 		<Note_en>(see Notes 1 and 3)</Note_en>
-		<noteIDs>6,121</noteIDs>
+		<noteIDs>T6,T121</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -13895,7 +13895,7 @@
 		<OctetNo>13</OctetNo>
 		<Contents_en>Number of Partitions (NP)</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>6</noteIDs>
+		<noteIDs>T6</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -13905,7 +13905,7 @@
 		<OctetNo>14-(14+2NP-1)</OctetNo>
 		<Contents_en>Partition set (list all partition numbers in the partition)</Contents_en>
 		<Note_en>(see Code table 4.PTN and Note 1)</Note_en>
-		<noteIDs>6</noteIDs>
+		<noteIDs>T6</noteIDs>
 		<codeTable>4.PTN</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -13915,7 +13915,7 @@
 		<OctetNo>(14+2NP)-(15+2NP)</OctetNo>
 		<Contents_en>Partition number (PN)</Contents_en>
 		<Note_en>(see Code table 4.PTN and Note 3)</Note_en>
-		<noteIDs>121</noteIDs>
+		<noteIDs>T121</noteIDs>
 		<codeTable>4.PTN</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -13955,7 +13955,7 @@
 		<OctetNo>(19+2NP)-(20+2NP)</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>6</noteIDs>
+		<noteIDs>T6</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -14065,7 +14065,7 @@
 		<OctetNo>11</OctetNo>
 		<Contents_en>Parameter number</Contents_en>
 		<Note_en>(see Code table 4.2 and Notes 2 and 3)</Note_en>
-		<noteIDs>60,121</noteIDs>
+		<noteIDs>T60,T121</noteIDs>
 		<codeTable>4.2</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -14075,7 +14075,7 @@
 		<OctetNo>12</OctetNo>
 		<Contents_en>Partition Table Number (PTN)</Contents_en>
 		<Note_en>(see Notes 1 and 3)</Note_en>
-		<noteIDs>6,121</noteIDs>
+		<noteIDs>T6,T121</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -14085,7 +14085,7 @@
 		<OctetNo>13</OctetNo>
 		<Contents_en>Number of Partitions (NP)</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>6</noteIDs>
+		<noteIDs>T6</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -14095,7 +14095,7 @@
 		<OctetNo>14-(14+2NP-1)</OctetNo>
 		<Contents_en>Partition set (list all partition numbers in the partition)</Contents_en>
 		<Note_en>(see Code table 4.PTN and Note 1)</Note_en>
-		<noteIDs>6</noteIDs>
+		<noteIDs>T6</noteIDs>
 		<codeTable>4.PTN</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -14105,7 +14105,7 @@
 		<OctetNo>(14+2NP)-(15+2NP)</OctetNo>
 		<Contents_en>Partition number (PN)</Contents_en>
 		<Note_en>(see Code table 4.PTN and Note 3)</Note_en>
-		<noteIDs>121</noteIDs>
+		<noteIDs>T121</noteIDs>
 		<codeTable>4.PTN</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -14145,7 +14145,7 @@
 		<OctetNo>(19+2NP)-(20+2NP)</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>6</noteIDs>
+		<noteIDs>T6</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -14305,7 +14305,7 @@
 		<OctetNo>13</OctetNo>
 		<Contents_en>Total number (NT) of tile/attribute pairs</Contents_en>
 		<Note_en>(see Notes 1 and 2)</Note_en>
-		<noteIDs>20,58</noteIDs>
+		<noteIDs>T20,T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -14315,7 +14315,7 @@
 		<OctetNo>14</OctetNo>
 		<Contents_en>Number of used spatial tiles (NUT)</Contents_en>
 		<Note_en>(see Notes 1 and 2)</Note_en>
-		<noteIDs>20,58</noteIDs>
+		<noteIDs>T20,T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -14325,7 +14325,7 @@
 		<OctetNo>15</OctetNo>
 		<Contents_en>Tile index (ITN = {1,…, NUT})</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>58</noteIDs>
+		<noteIDs>T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -14335,7 +14335,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Number of used tile attributes (NAT) for tile ITN</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>58</noteIDs>
+		<noteIDs>T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -14345,7 +14345,7 @@
 		<OctetNo>17</OctetNo>
 		<Contents_en>Attribute of tile (A = {A(1),…, A(NAT(ITN))})</Contents_en>
 		<Note_en>(see Code table 4.241 and Note 1)</Note_en>
-		<noteIDs>58</noteIDs>
+		<noteIDs>T58</noteIDs>
 		<codeTable>4.241</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -14385,7 +14385,7 @@
 		<OctetNo>21-22</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -14515,7 +14515,7 @@
 		<OctetNo>13</OctetNo>
 		<Contents_en>Total number (NT) of tile/attribute pairs</Contents_en>
 		<Note_en>(see Notes 1 and 2)</Note_en>
-		<noteIDs>20,58</noteIDs>
+		<noteIDs>T20,T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Deprecated</Status>
@@ -14525,7 +14525,7 @@
 		<OctetNo>14</OctetNo>
 		<Contents_en>Number of used spatial tiles (NUT)</Contents_en>
 		<Note_en>(see Notes 1 and 2)</Note_en>
-		<noteIDs>20,58</noteIDs>
+		<noteIDs>T20,T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Deprecated</Status>
@@ -14535,7 +14535,7 @@
 		<OctetNo>15</OctetNo>
 		<Contents_en>Tile index (ITN = {1,…, NUT})</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>58</noteIDs>
+		<noteIDs>T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Deprecated</Status>
@@ -14545,7 +14545,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Number of used tile attributes (NAT) for tile ITN</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>58</noteIDs>
+		<noteIDs>T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Deprecated</Status>
@@ -14555,7 +14555,7 @@
 		<OctetNo>17</OctetNo>
 		<Contents_en>Attribute of tile (A = {A(1),…, A(NAT(ITN))})</Contents_en>
 		<Note_en>(see Code table 4.241 and Note 1)</Note_en>
-		<noteIDs>58</noteIDs>
+		<noteIDs>T58</noteIDs>
 		<codeTable>4.241</codeTable>
 		<flagTable/>
 		<Status>Deprecated</Status>
@@ -14595,7 +14595,7 @@
 		<OctetNo>21-22</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Deprecated</Status>
@@ -14755,7 +14755,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Number of modes (N) of distribution</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>36</noteIDs>
+		<noteIDs>T36</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -14845,7 +14845,7 @@
 		<OctetNo>(24+5Np)-(25+5Np)</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -14985,7 +14985,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Number of modes (N) of distribution</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>36</noteIDs>
+		<noteIDs>T36</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -15075,7 +15075,7 @@
 		<OctetNo>(24+5Np)-(25+5Np)</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -15235,7 +15235,7 @@
 		<OctetNo>13</OctetNo>
 		<Contents_en>Total number (NT) of tile/attribute pairs</Contents_en>
 		<Note_en>(see Notes 1 and 2)</Note_en>
-		<noteIDs>20,58</noteIDs>
+		<noteIDs>T20,T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -15245,7 +15245,7 @@
 		<OctetNo>14</OctetNo>
 		<Contents_en>Number of used spatial tiles (NUT)</Contents_en>
 		<Note_en>(see Notes 1 and 2)</Note_en>
-		<noteIDs>20,58</noteIDs>
+		<noteIDs>T20,T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -15255,7 +15255,7 @@
 		<OctetNo>15</OctetNo>
 		<Contents_en>Tile index (ITN = {1,…, NUT})</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>58</noteIDs>
+		<noteIDs>T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -15265,7 +15265,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Number of used tile attributes (NAT) for tile ITN</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>58</noteIDs>
+		<noteIDs>T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -15275,7 +15275,7 @@
 		<OctetNo>17</OctetNo>
 		<Contents_en>Attribute of tile (see Code table 4.241)) (A = {A(1),…, A(NAT(ITN))})</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>58</noteIDs>
+		<noteIDs>T58</noteIDs>
 		<codeTable>4.241</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -15315,7 +15315,7 @@
 		<OctetNo>21-22</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -15495,7 +15495,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -15625,7 +15625,7 @@
 		<OctetNo>38-39</OctetNo>
 		<Contents_en>Year of model version date</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>127</noteIDs>
+		<noteIDs>T127</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -15755,7 +15755,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -15785,7 +15785,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -15885,7 +15885,7 @@
 		<OctetNo>38-39</OctetNo>
 		<Contents_en>Year of model version date</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>127</noteIDs>
+		<noteIDs>T127</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16075,7 +16075,7 @@
 		<OctetNo>65-68</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 4 and 5)</Note_en>
-		<noteIDs>7,99</noteIDs>
+		<noteIDs>T7,T99</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16155,7 +16155,7 @@
 		<OctetNo>13</OctetNo>
 		<Contents_en>Total number (NT) of tile/attribute pairs</Contents_en>
 		<Note_en>(see Notes 1 and 2)</Note_en>
-		<noteIDs>20,58</noteIDs>
+		<noteIDs>T20,T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16165,7 +16165,7 @@
 		<OctetNo>14</OctetNo>
 		<Contents_en>Number of used spatial tiles (NUT)</Contents_en>
 		<Note_en>(see Notes 1 and 2)</Note_en>
-		<noteIDs>20,58</noteIDs>
+		<noteIDs>T20,T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16175,7 +16175,7 @@
 		<OctetNo>15</OctetNo>
 		<Contents_en>Tile index (ITN = {1,…, NUT})</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>58</noteIDs>
+		<noteIDs>T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16185,7 +16185,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Number of used tile attributes (NAT) for tile ITN</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>58</noteIDs>
+		<noteIDs>T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16195,7 +16195,7 @@
 		<OctetNo>17</OctetNo>
 		<Contents_en>Attribute of tile (A = {A(1),…, A(NAT(ITN))})</Contents_en>
 		<Note_en>(see Code table 4.241 and Note 1)</Note_en>
-		<noteIDs>58</noteIDs>
+		<noteIDs>T58</noteIDs>
 		<codeTable>4.241</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16235,7 +16235,7 @@
 		<OctetNo>21-22</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16265,7 +16265,7 @@
 		<OctetNo>25-28</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 24</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16465,7 +16465,7 @@
 		<OctetNo>61-64</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 5 and 6)</Note_en>
-		<noteIDs>7,101</noteIDs>
+		<noteIDs>T7,T101</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16545,7 +16545,7 @@
 		<OctetNo>13</OctetNo>
 		<Contents_en>Total number (NT) of tile/attribute pairs</Contents_en>
 		<Note_en>(see Notes 1 and 2)</Note_en>
-		<noteIDs>20,58</noteIDs>
+		<noteIDs>T20,T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16555,7 +16555,7 @@
 		<OctetNo>14</OctetNo>
 		<Contents_en>Number of used spatial tiles (NUT)</Contents_en>
 		<Note_en>(see Notes 1 and 2)</Note_en>
-		<noteIDs>20,58</noteIDs>
+		<noteIDs>T20,T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16565,7 +16565,7 @@
 		<OctetNo>15</OctetNo>
 		<Contents_en>Tile index (ITN = {1,…, NUT})</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>58</noteIDs>
+		<noteIDs>T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16575,7 +16575,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Number of used tile attributes (NAT) for tile ITN</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>58</noteIDs>
+		<noteIDs>T58</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16585,7 +16585,7 @@
 		<OctetNo>17</OctetNo>
 		<Contents_en>Attribute of tile (A = {A(1),…, A(NAT(ITN))})</Contents_en>
 		<Note_en>(see Code table 4.241 and Note 1)</Note_en>
-		<noteIDs>58</noteIDs>
+		<noteIDs>T58</noteIDs>
 		<codeTable>4.241</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16625,7 +16625,7 @@
 		<OctetNo>21-22</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16655,7 +16655,7 @@
 		<OctetNo>25-28</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 24</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16885,7 +16885,7 @@
 		<OctetNo>64-67</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 5 and 6)</Note_en>
-		<noteIDs>7,103</noteIDs>
+		<noteIDs>T7,T103</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16975,7 +16975,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Number of modes (N) of distribution</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>36</noteIDs>
+		<noteIDs>T36</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -16995,7 +16995,7 @@
 		<OctetNo>18-19</OctetNo>
 		<Contents_en>Type of distribution function</Contents_en>
 		<Note_en>(see Code table 4.240 and Note 2)</Note_en>
-		<noteIDs>19</noteIDs>
+		<noteIDs>T19</noteIDs>
 		<codeTable>4.240</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -17065,7 +17065,7 @@
 		<OctetNo>(24+5Np)-(25+5Np)</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -17095,7 +17095,7 @@
 		<OctetNo>(28+5Np)-(31+5Np)</OctetNo>
 		<Contents_en>Forecast time in units defined by the previous octet</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -17295,7 +17295,7 @@
 		<OctetNo>(64+5Np)-(67+5Np)</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 5 and 6)</Note_en>
-		<noteIDs>7,110</noteIDs>
+		<noteIDs>T7,T110</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -17385,7 +17385,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Number of modes (N) of distribution</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>36</noteIDs>
+		<noteIDs>T36</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -17405,7 +17405,7 @@
 		<OctetNo>18-19</OctetNo>
 		<Contents_en>Type of distribution function</Contents_en>
 		<Note_en>(see Code table 4.240 and Note 2)</Note_en>
-		<noteIDs>19</noteIDs>
+		<noteIDs>T19</noteIDs>
 		<codeTable>4.240</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -17475,7 +17475,7 @@
 		<OctetNo>(24+5Np)-(25+5Np)</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -17505,7 +17505,7 @@
 		<OctetNo>(28+5Np)-(31+5Np)</OctetNo>
 		<Contents_en>Forecast time in units defined by the previous octet</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -17735,7 +17735,7 @@
 		<OctetNo>(67+5Np)-(70+5Np)</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 5 and 6)</Note_en>
-		<noteIDs>7,110</noteIDs>
+		<noteIDs>T7,T110</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -17785,7 +17785,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -17795,7 +17795,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Common Code table C-11 and Note 2)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -17805,7 +17805,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -17845,7 +17845,7 @@
 		<OctetNo>20-21</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -17965,7 +17965,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -17975,7 +17975,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Common Code table C-11 and Note 2)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -17985,7 +17985,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -18025,7 +18025,7 @@
 		<OctetNo>20-21</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -18195,7 +18195,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -18205,7 +18205,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Common Code table C-11 and Note 2)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -18215,7 +18215,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -18255,7 +18255,7 @@
 		<OctetNo>20-21</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -18285,7 +18285,7 @@
 		<OctetNo>24-27</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 23</Contents_en>
 		<Note_en>(see Note 5)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -18485,7 +18485,7 @@
 		<OctetNo>60-63</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 6 and 7)</Note_en>
-		<noteIDs>7,106</noteIDs>
+		<noteIDs>T7,T106</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -18555,7 +18555,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -18565,7 +18565,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Common Code table C-11 and Note 2)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -18575,7 +18575,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -18615,7 +18615,7 @@
 		<OctetNo>20-21</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -18645,7 +18645,7 @@
 		<OctetNo>24-27</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 23</Contents_en>
 		<Note_en>(see Note 5)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -18875,7 +18875,7 @@
 		<OctetNo>63-66</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 6 and 7)</Note_en>
-		<noteIDs>7,102</noteIDs>
+		<noteIDs>T7,T102</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -18975,7 +18975,7 @@
 		<OctetNo>18-19</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -19145,7 +19145,7 @@
 		<OctetNo>18-19</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -19365,7 +19365,7 @@
 		<OctetNo>18-19</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -19395,7 +19395,7 @@
 		<OctetNo>22-25</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 21</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -19595,7 +19595,7 @@
 		<OctetNo>58-61</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,99</noteIDs>
+		<noteIDs>T7,T99</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -19715,7 +19715,7 @@
 		<OctetNo>18-19</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -19745,7 +19745,7 @@
 		<OctetNo>22-25</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 21</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -19975,7 +19975,7 @@
 		<OctetNo>61-64</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,101</noteIDs>
+		<noteIDs>T7,T101</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -20175,7 +20175,7 @@
 		<OctetNo>40-41</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -20445,7 +20445,7 @@
 		<OctetNo>40-41</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -20715,7 +20715,7 @@
 		<OctetNo>29-30</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -20745,7 +20745,7 @@
 		<OctetNo>33-36</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 32</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -20945,7 +20945,7 @@
 		<OctetNo>69-72</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,105</noteIDs>
+		<noteIDs>T7,T105</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -21115,7 +21115,7 @@
 		<OctetNo>29-30</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -21145,7 +21145,7 @@
 		<OctetNo>33-36</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 32</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -21375,7 +21375,7 @@
 		<OctetNo>72-75</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,105</noteIDs>
+		<noteIDs>T7,T105</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -21545,7 +21545,7 @@
 		<OctetNo>29-30</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -21575,7 +21575,7 @@
 		<OctetNo>33-36</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 32</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -21805,7 +21805,7 @@
 		<OctetNo>72-75</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,110</noteIDs>
+		<noteIDs>T7,T110</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -21965,7 +21965,7 @@
 		<OctetNo>28-29</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -21995,7 +21995,7 @@
 		<OctetNo>32-35</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 31</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -22225,7 +22225,7 @@
 		<OctetNo>71-74</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,107</noteIDs>
+		<noteIDs>T7,T107</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -22305,7 +22305,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -22485,7 +22485,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -22515,7 +22515,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by previous octet</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -22745,7 +22745,7 @@
 		<OctetNo>59-62</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>7</noteIDs>
+		<noteIDs>T7</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -22985,7 +22985,7 @@
 		<OctetNo>36</OctetNo>
 		<Contents_en>Indicator of units of forecast time</Contents_en>
 		<Note_en>(see Note and Code table 4.4)</Note_en>
-		<noteIDs>70</noteIDs>
+		<noteIDs>T70</noteIDs>
 		<codeTable>4.4</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -22995,7 +22995,7 @@
 		<OctetNo>37-40</OctetNo>
 		<Contents_en>Forecast time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>70</noteIDs>
+		<noteIDs>T70</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -23065,7 +23065,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -23075,7 +23075,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Common Code table C-11 and Note 2)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -23085,7 +23085,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -23125,7 +23125,7 @@
 		<OctetNo>20-21</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -23155,7 +23155,7 @@
 		<OctetNo>24-27</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 23</Contents_en>
 		<Note_en>(see Note 5)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -23285,7 +23285,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -23295,7 +23295,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Common Code table C-11 and Note 2)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -23305,7 +23305,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -23345,7 +23345,7 @@
 		<OctetNo>20-21</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -23375,7 +23375,7 @@
 		<OctetNo>24-27</OctetNo>
 		<Contents_en>Forecast time in units defined by previous octet</Contents_en>
 		<Note_en>(see Note 5)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -23595,7 +23595,7 @@
 		<OctetNo>64-67</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Note 6)</Note_en>
-		<noteIDs>7</noteIDs>
+		<noteIDs>T7</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -23705,7 +23705,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -23735,7 +23735,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -24005,7 +24005,7 @@
 		<OctetNo>(68+12(NC-1))-(71+12(NC-1))</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,157</noteIDs>
+		<noteIDs>T7,T157</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -24285,7 +24285,7 @@
 		<OctetNo>40-43</OctetNo>
 		<Contents_en>Forecast time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>156</noteIDs>
+		<noteIDs>T156</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -24375,7 +24375,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -24385,7 +24385,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Note 2 and Common Code table C-11)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -24395,7 +24395,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -24575,7 +24575,7 @@
 		<OctetNo>41</OctetNo>
 		<Contents_en>Indicator of units of forecast time</Contents_en>
 		<Note_en>(see Note 5 and Code table 4.4)</Note_en>
-		<noteIDs>70</noteIDs>
+		<noteIDs>T70</noteIDs>
 		<codeTable>4.4</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -24585,7 +24585,7 @@
 		<OctetNo>42-45</OctetNo>
 		<Contents_en>Forecast time</Contents_en>
 		<Note_en>(see Notes 4 and 5)</Note_en>
-		<noteIDs>155,70</noteIDs>
+		<noteIDs>T155,T70</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -24675,7 +24675,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -24685,7 +24685,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Note 2 and Common Code table C-11)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -24695,7 +24695,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -24915,7 +24915,7 @@
 		<OctetNo>45-48</OctetNo>
 		<Contents_en>Forecast time</Contents_en>
 		<Note_en>(see Notes 4 and 5)</Note_en>
-		<noteIDs>154,70</noteIDs>
+		<noteIDs>T154,T70</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25115,7 +25115,7 @@
 		<OctetNo>29-32</OctetNo>
 		<Contents_en>Length of the time range over which statistical processing is done in units defined by the previous octet</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>140</noteIDs>
+		<noteIDs>T140</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25125,7 +25125,7 @@
 		<OctetNo>33</OctetNo>
 		<Contents_en>Number of statistically processed fields used in the local time composite field</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>141</noteIDs>
+		<noteIDs>T141</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25145,7 +25145,7 @@
 		<OctetNo>35</OctetNo>
 		<Contents_en>n - number of analyses or forecasts used to create the composite data field at the local time specified in section 1 (n &gt;= 1)</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>142</noteIDs>
+		<noteIDs>T142</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25215,7 +25215,7 @@
 		<OctetNo>43</OctetNo>
 		<Contents_en>Indicator of units of forecast time</Contents_en>
 		<Note_en>(see Note 6 and Code table 4.4)</Note_en>
-		<noteIDs>70</noteIDs>
+		<noteIDs>T70</noteIDs>
 		<codeTable>4.4</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25225,7 +25225,7 @@
 		<OctetNo>44-47</OctetNo>
 		<Contents_en>Forecast time</Contents_en>
 		<Note_en>(see Notes 4 and 6)</Note_en>
-		<noteIDs>153,70</noteIDs>
+		<noteIDs>T153,T70</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25255,7 +25255,7 @@
 		<OctetNo>50-53</OctetNo>
 		<Contents_en>Time increments between successive forecast times</Contents_en>
 		<Note_en>(see Note 5)</Note_en>
-		<noteIDs>143</noteIDs>
+		<noteIDs>T143</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25455,7 +25455,7 @@
 		<OctetNo>32-35</OctetNo>
 		<Contents_en>Length of the time range over which statistical processing is done in units defined by the previous octet</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>140</noteIDs>
+		<noteIDs>T140</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25465,7 +25465,7 @@
 		<OctetNo>36</OctetNo>
 		<Contents_en>Number of statistically processed fields used in the local time composite field</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>141</noteIDs>
+		<noteIDs>T141</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25485,7 +25485,7 @@
 		<OctetNo>38</OctetNo>
 		<Contents_en>n - number of forecasts used to create the composite data field at the local time specified in section 1 (n &gt;= 1)</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>144</noteIDs>
+		<noteIDs>T144</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25565,7 +25565,7 @@
 		<OctetNo>47-50</OctetNo>
 		<Contents_en>Forecast time</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>152</noteIDs>
+		<noteIDs>T152</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25595,7 +25595,7 @@
 		<OctetNo>53-56</OctetNo>
 		<Contents_en>Time increments between successive forecast times</Contents_en>
 		<Note_en>(see Note 5)</Note_en>
-		<noteIDs>145</noteIDs>
+		<noteIDs>T145</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25655,7 +25655,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25665,7 +25665,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Note 2 and Common Code table C-11)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25675,7 +25675,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25795,7 +25795,7 @@
 		<OctetNo>34-37</OctetNo>
 		<Contents_en>Length of the time range over which statistical processing is done in units defined by the previous octet</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>140</noteIDs>
+		<noteIDs>T140</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25805,7 +25805,7 @@
 		<OctetNo>38</OctetNo>
 		<Contents_en>Number of statistically processed fields used in the local time composite field</Contents_en>
 		<Note_en>(see Note 5)</Note_en>
-		<noteIDs>141</noteIDs>
+		<noteIDs>T141</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25825,7 +25825,7 @@
 		<OctetNo>40</OctetNo>
 		<Contents_en>n - number of analyses or forecasts used to create the composite data field at the local time specified in section 1 (n &gt;= 1)</Contents_en>
 		<Note_en>(see Note 6)</Note_en>
-		<noteIDs>146</noteIDs>
+		<noteIDs>T146</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25905,7 +25905,7 @@
 		<OctetNo>49-52</OctetNo>
 		<Contents_en>Forecast time</Contents_en>
 		<Note_en>(see Notes 7 and 9)</Note_en>
-		<noteIDs>151,70</noteIDs>
+		<noteIDs>T151,T70</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25935,7 +25935,7 @@
 		<OctetNo>55-58</OctetNo>
 		<Contents_en>Time increments between successive forecast times</Contents_en>
 		<Note_en>(see Note 8)</Note_en>
-		<noteIDs>147</noteIDs>
+		<noteIDs>T147</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -25995,7 +25995,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26005,7 +26005,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Note 2 and Common Code table C-11)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26015,7 +26015,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26165,7 +26165,7 @@
 		<OctetNo>37-40</OctetNo>
 		<Contents_en>Length of the time range over which statistical processing is done in units defined by the previous octet</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>140</noteIDs>
+		<noteIDs>T140</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26175,7 +26175,7 @@
 		<OctetNo>41</OctetNo>
 		<Contents_en>Number of statistically processed fields used in the local time composite field</Contents_en>
 		<Note_en>(see Note 5)</Note_en>
-		<noteIDs>141</noteIDs>
+		<noteIDs>T141</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26195,7 +26195,7 @@
 		<OctetNo>43</OctetNo>
 		<Contents_en>n - number of forecasts used to create the composite data field at the local time specified in section 1 (n &gt;= 1)</Contents_en>
 		<Note_en>(see Note 6)</Note_en>
-		<noteIDs>148</noteIDs>
+		<noteIDs>T148</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26275,7 +26275,7 @@
 		<OctetNo>52-55</OctetNo>
 		<Contents_en>Forecast time</Contents_en>
 		<Note_en>(see Notes 7 and 9)</Note_en>
-		<noteIDs>150,70</noteIDs>
+		<noteIDs>T150,T70</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26305,7 +26305,7 @@
 		<OctetNo>58-61</OctetNo>
 		<Contents_en>Time increments between successive forecast times</Contents_en>
 		<Note_en>(see Note 8)</Note_en>
-		<noteIDs>149</noteIDs>
+		<noteIDs>T149</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26435,7 +26435,7 @@
 		<OctetNo>23-24</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26495,7 +26495,7 @@
 		<OctetNo>36+(ND-1)*4</OctetNo>
 		<Contents_en>Scale factor of wave frequencies</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>162</noteIDs>
+		<noteIDs>T162</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26505,7 +26505,7 @@
 		<OctetNo>(37+(ND-1)*4+(NF-1)*4)-(40+(ND-1)*4+(NF-1)*4)</OctetNo>
 		<Contents_en>Scaled values of wave frequencies</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>161</noteIDs>
+		<noteIDs>T161</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26625,7 +26625,7 @@
 		<OctetNo>23-24</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26705,7 +26705,7 @@
 		<OctetNo>(35+(ND-1)*4)-(38+(ND-1)*4)</OctetNo>
 		<Contents_en>Scaled values of wave directions</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>162</noteIDs>
+		<noteIDs>T162</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26725,7 +26725,7 @@
 		<OctetNo>(40+(ND-1)*4+(NF-1)*4)-(43+(ND-1)*4+(NF-1)*4)</OctetNo>
 		<Contents_en>Scaled values of wave frequencies</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>161</noteIDs>
+		<noteIDs>T161</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26845,7 +26845,7 @@
 		<OctetNo>23-24</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26925,7 +26925,7 @@
 		<OctetNo>(34+(NDSP-1)*5)-(37+(NDSP-1)*5)</OctetNo>
 		<Contents_en>Scaled value of wave direction sequence parameter</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>162</noteIDs>
+		<noteIDs>T162</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -26955,7 +26955,7 @@
 		<OctetNo>(36+NDSP*5+(NFSP-1)*5)-(39+NDSP*5+(NFSP-1)*5)</OctetNo>
 		<Contents_en>Scaled value of wave frequency sequence parameter</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>161</noteIDs>
+		<noteIDs>T161</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -27075,7 +27075,7 @@
 		<OctetNo>23-24</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -27185,7 +27185,7 @@
 		<OctetNo>(37+(NDSP-1)*5)-(40+(NDSP-1)*5)</OctetNo>
 		<Contents_en>Scaled value of wave direction sequence parameter</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>162</noteIDs>
+		<noteIDs>T162</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -27215,7 +27215,7 @@
 		<OctetNo>(39+NDSP*5+(NFSP-1)*5)-(42+NDSP*5+(NFSP-1)*5)</OctetNo>
 		<Contents_en>Scaled value of wave frequency sequence parameter</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>161</noteIDs>
+		<noteIDs>T161</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -27265,7 +27265,7 @@
 		<OctetNo>14-17</OctetNo>
 		<Contents_en>Scaled value of lower wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -27285,7 +27285,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Scaled value of upper wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -27325,7 +27325,7 @@
 		<OctetNo>26-27</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -27465,7 +27465,7 @@
 		<OctetNo>14-17</OctetNo>
 		<Contents_en>Scaled value of lower wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -27485,7 +27485,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Scaled value of upper wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -27525,7 +27525,7 @@
 		<OctetNo>26-27</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -27765,7 +27765,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -28025,7 +28025,7 @@
 		<OctetNo>61+(NT-1)*12</OctetNo>
 		<Contents_en>Number of additional parameters for reference period - NA</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>164</noteIDs>
+		<noteIDs>T164</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -28125,7 +28125,7 @@
 		<OctetNo>73+(NT-1)*12+NA*5</OctetNo>
 		<Contents_en>Number of reference period time range - NR</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>165</noteIDs>
+		<noteIDs>T165</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -28275,7 +28275,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -28565,7 +28565,7 @@
 		<OctetNo>64+(NT-1)*12</OctetNo>
 		<Contents_en>Number of additional parameters for reference period - NA</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>164</noteIDs>
+		<noteIDs>T164</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -28665,7 +28665,7 @@
 		<OctetNo>76+(NT-1)*12+NA*5</OctetNo>
 		<Contents_en>Number of reference period time range - NR</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>165</noteIDs>
+		<noteIDs>T165</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -28815,7 +28815,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -29095,7 +29095,7 @@
 		<OctetNo>63+(NT-1)*12</OctetNo>
 		<Contents_en>Number of additional parameters for reference period - NA</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>164</noteIDs>
+		<noteIDs>T164</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -29195,7 +29195,7 @@
 		<OctetNo>75+(NT-1)*12+NA*5</OctetNo>
 		<Contents_en>Number of reference period time range - NR</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>165</noteIDs>
+		<noteIDs>T165</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -29235,8 +29235,8 @@
 		<OctetNo>10</OctetNo>
 		<Contents_en>Parameter category</Contents_en>
 		<Note_en>(see Code table 4.1)</Note_en>
-		<noteIDs>4.1</noteIDs>
-		<codeTable/>
+		<noteIDs/>
+		<codeTable>4.1</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
 	</GRIB2_Template_en>
@@ -29245,8 +29245,8 @@
 		<OctetNo>11</OctetNo>
 		<Contents_en>Parameter number</Contents_en>
 		<Note_en>(see Code table 4.2)</Note_en>
-		<noteIDs>4.2</noteIDs>
-		<codeTable/>
+		<noteIDs/>
+		<codeTable>4.2</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
 	</GRIB2_Template_en>
@@ -29434,8 +29434,8 @@
 		<Title_en>Product definition template 4.109 - Individual ensemble forecast, control and perturbed, at a horizontal level or in a horizontal layer at a point in time for generic optical products</Title_en>
 		<OctetNo>10</OctetNo>
 		<Contents_en>Parameter category</Contents_en>
-		<Note_en/>
-		<noteIDs>(see Code table 4.1)</noteIDs>
+		<Note_en>(see Code table 4.1)</Note_en>
+		<noteIDs/>
 		<codeTable>4.1</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -29445,8 +29445,8 @@
 		<OctetNo>11</OctetNo>
 		<Contents_en>Parameter number</Contents_en>
 		<Note_en>(see Code table 4.2)</Note_en>
-		<noteIDs>4.2</noteIDs>
-		<codeTable/>
+		<noteIDs/>
+		<codeTable>4.2</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
 	</GRIB2_Template_en>
@@ -29685,8 +29685,8 @@
 		<OctetNo>10</OctetNo>
 		<Contents_en>Parameter category</Contents_en>
 		<Note_en>(see Code table 4.1)</Note_en>
-		<noteIDs>4.1</noteIDs>
-		<codeTable/>
+		<noteIDs/>
+		<codeTable>4.1</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
 	</GRIB2_Template_en>
@@ -29695,8 +29695,8 @@
 		<OctetNo>11</OctetNo>
 		<Contents_en>Parameter number</Contents_en>
 		<Note_en>(see Code table 4.2)</Note_en>
-		<noteIDs>4.2</noteIDs>
-		<codeTable/>
+		<noteIDs/>
+		<codeTable>4.2</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
 	</GRIB2_Template_en>
@@ -30065,8 +30065,8 @@
 		<OctetNo>10</OctetNo>
 		<Contents_en>Parameter category</Contents_en>
 		<Note_en>(see Code table 4.1)</Note_en>
-		<noteIDs>4.1</noteIDs>
-		<codeTable/>
+		<noteIDs/>
+		<codeTable>4.1</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
 	</GRIB2_Template_en>
@@ -30075,8 +30075,8 @@
 		<OctetNo>11</OctetNo>
 		<Contents_en>Parameter number</Contents_en>
 		<Note_en>(see Code table 4.2)</Note_en>
-		<noteIDs>4.2</noteIDs>
-		<codeTable/>
+		<noteIDs/>
+		<codeTable>4.2</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
 	</GRIB2_Template_en>
@@ -30565,7 +30565,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -30895,7 +30895,7 @@
 		<OctetNo>74+(NT-1)*12</OctetNo>
 		<Contents_en>Number of additional parameters for reference period - NA</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>164</noteIDs>
+		<noteIDs>T164</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -30995,7 +30995,7 @@
 		<OctetNo>86+(NT-1)*12+NA*5</OctetNo>
 		<Contents_en>Number of reference period time range - NR</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>165</noteIDs>
+		<noteIDs>T165</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -32465,7 +32465,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -32665,7 +32665,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -32695,7 +32695,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -32925,7 +32925,7 @@
 		<OctetNo>64-67</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,99</noteIDs>
+		<noteIDs>T7,T99</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -33005,7 +33005,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -33265,7 +33265,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -33295,7 +33295,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -33585,7 +33585,7 @@
 		<OctetNo>73-76</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,95</noteIDs>
+		<noteIDs>T7,T95</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -33675,7 +33675,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -34145,7 +34145,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -34185,7 +34185,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -34485,7 +34485,7 @@
 		<OctetNo>73-76</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,95</noteIDs>
+		<noteIDs>T7,T95</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -34635,7 +34635,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -34985,7 +34985,7 @@
 		<OctetNo>79+(NT-1)*12</OctetNo>
 		<Contents_en>Number of additional parameterss for reference period (NA)</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>164</noteIDs>
+		<noteIDs>T164</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -35085,7 +35085,7 @@
 		<OctetNo>91+(NT-1)*12+NA*5</OctetNo>
 		<Contents_en>Number of reference period time range (NR)</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>165</noteIDs>
+		<noteIDs>T165</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -35465,7 +35465,7 @@
 		<OctetNo>40-41</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -35795,7 +35795,7 @@
 		<OctetNo>40-41</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -36175,7 +36175,7 @@
 		<OctetNo>40-41</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -36205,7 +36205,7 @@
 		<OctetNo>44-47</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 43</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -36685,7 +36685,7 @@
 		<OctetNo>40-41</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -37065,7 +37065,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -37185,7 +37185,7 @@
 		<OctetNo>37</OctetNo>
 		<Contents_en>Number of additional parameters for reference period (NA)</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>164</noteIDs>
+		<noteIDs>T164</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -37285,7 +37285,7 @@
 		<OctetNo>49+NA*5</OctetNo>
 		<Contents_en>Number of reference period time range (NR)</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>165</noteIDs>
+		<noteIDs>T165</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -37415,7 +37415,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -37565,7 +37565,7 @@
 		<OctetNo>40</OctetNo>
 		<Contents_en>Number of additional parameters for reference period (NA)</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>164</noteIDs>
+		<noteIDs>T164</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -37665,7 +37665,7 @@
 		<OctetNo>52+NA*5</OctetNo>
 		<Contents_en>Number of reference period time range (NR)</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>165</noteIDs>
+		<noteIDs>T165</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -37795,7 +37795,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -37935,7 +37935,7 @@
 		<OctetNo>39</OctetNo>
 		<Contents_en>Number of additional parameters for reference period (NA)</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>164</noteIDs>
+		<noteIDs>T164</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -38035,7 +38035,7 @@
 		<OctetNo>51+NA*5</OctetNo>
 		<Contents_en>Number of reference period time range (NR)</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>165</noteIDs>
+		<noteIDs>T165</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -38165,7 +38165,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -38355,7 +38355,7 @@
 		<OctetNo>50</OctetNo>
 		<Contents_en>Number of additional parameters for reference period (NA)</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>164</noteIDs>
+		<noteIDs>T164</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -38455,7 +38455,7 @@
 		<OctetNo>62+NA*5</OctetNo>
 		<Contents_en>Number of reference period time range (NR)</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>165</noteIDs>
+		<noteIDs>T165</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -38585,7 +38585,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -38725,7 +38725,7 @@
 		<OctetNo>41</OctetNo>
 		<Contents_en>Number of additional parameters for reference period (NA)</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>164</noteIDs>
+		<noteIDs>T164</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -38825,7 +38825,7 @@
 		<OctetNo>53+NA*5</OctetNo>
 		<Contents_en>Number of reference period time range (NR)</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>165</noteIDs>
+		<noteIDs>T165</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -38925,7 +38925,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -38935,7 +38935,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Common Code table C-11 and Note 2)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -38945,7 +38945,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -38985,7 +38985,7 @@
 		<OctetNo>20-21</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -39015,7 +39015,7 @@
 		<OctetNo>24-27</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 23</Contents_en>
 		<Note_en>(see Note 5)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -39125,7 +39125,7 @@
 		<OctetNo>46</OctetNo>
 		<Contents_en>Number of additional parameters for reference period (NA)</Contents_en>
 		<Note_en>(see Note 6)</Note_en>
-		<noteIDs>164</noteIDs>
+		<noteIDs>T164</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -39225,7 +39225,7 @@
 		<OctetNo>58+NA*5</OctetNo>
 		<Contents_en>Number of reference period time range (NR)</Contents_en>
 		<Note_en>(see Note 7)</Note_en>
-		<noteIDs>165</noteIDs>
+		<noteIDs>T165</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -39365,7 +39365,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -39395,7 +39395,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by previous octet</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -39615,7 +39615,7 @@
 		<OctetNo>59+(nt-1)*12-62+(nt-1)*12</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>7</noteIDs>
+		<noteIDs>T7</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -39645,7 +39645,7 @@
 		<OctetNo>65+(NT-1)*12</OctetNo>
 		<Contents_en>Number of additional parameters for reference period (NA)</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>164</noteIDs>
+		<noteIDs>T164</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -39745,7 +39745,7 @@
 		<OctetNo>77+(NT-1)*12+NA*5</OctetNo>
 		<Contents_en>Number of reference period time range (NR)</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>165</noteIDs>
+		<noteIDs>T165</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -39855,7 +39855,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -39865,7 +39865,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Common Code table C-11 and Note 2)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -39875,7 +39875,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -39915,7 +39915,7 @@
 		<OctetNo>20-21</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -39945,7 +39945,7 @@
 		<OctetNo>24-27</OctetNo>
 		<Contents_en>Forecast time in units defined by previous octet</Contents_en>
 		<Note_en>(see Note 5)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -40165,7 +40165,7 @@
 		<OctetNo>(64+(nt-1)*12) - (67+(nt-1)*12)</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Note 6)</Note_en>
-		<noteIDs>7</noteIDs>
+		<noteIDs>T7</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -40195,7 +40195,7 @@
 		<OctetNo>70+(NT-1)*12</OctetNo>
 		<Contents_en>Number of additional parameters for reference period (NA)</Contents_en>
 		<Note_en>(see Note 7)</Note_en>
-		<noteIDs>164</noteIDs>
+		<noteIDs>T164</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -40295,7 +40295,7 @@
 		<OctetNo>82+(NT-1)*12+NA*5</OctetNo>
 		<Contents_en>Number of reference period time range (NR)</Contents_en>
 		<Note_en>(see Note 8)</Note_en>
-		<noteIDs>165</noteIDs>
+		<noteIDs>T165</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -40435,7 +40435,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -40645,7 +40645,7 @@
 		<OctetNo>55</OctetNo>
 		<Contents_en>Number of additional parameters for reference period (NA)</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>164</noteIDs>
+		<noteIDs>T164</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -40745,7 +40745,7 @@
 		<OctetNo>67+NA*5</OctetNo>
 		<Contents_en>Number of reference period time range (NR)</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>165</noteIDs>
+		<noteIDs>T165</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -40945,7 +40945,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -41195,7 +41195,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -41225,7 +41225,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -41505,7 +41505,7 @@
 		<OctetNo>67-70</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,97</noteIDs>
+		<noteIDs>T7,T97</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -41575,7 +41575,7 @@
 		<OctetNo>14-17</OctetNo>
 		<Contents_en>Scaled value of lower wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -41595,7 +41595,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Scaled value of upper wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -41635,7 +41635,7 @@
 		<OctetNo>26-27</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -41835,7 +41835,7 @@
 		<OctetNo>14-17</OctetNo>
 		<Contents_en>Scaled value of lower wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -41855,7 +41855,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Scaled value of upper wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -41895,7 +41895,7 @@
 		<OctetNo>26-27</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -42195,7 +42195,7 @@
 		<OctetNo>23-24</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -42315,7 +42315,7 @@
 		<OctetNo>43 + (ND-1)*4</OctetNo>
 		<Contents_en>Scale factor of wave frequencies</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>162</noteIDs>
+		<noteIDs>T162</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -42325,7 +42325,7 @@
 		<OctetNo>(44 + (ND-1)*4 + (NF-1)*4) - (47 + (ND-1)*4 + (NF-1)*4)</OctetNo>
 		<Contents_en>Scaled values of wave frequencies</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>161</noteIDs>
+		<noteIDs>T161</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -42445,7 +42445,7 @@
 		<OctetNo>23-24</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -42585,7 +42585,7 @@
 		<OctetNo>(48 + (ND-1)*4) - (51 + (ND-1)*4)</OctetNo>
 		<Contents_en>Scaled values of wave directions</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>162</noteIDs>
+		<noteIDs>T162</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -42605,7 +42605,7 @@
 		<OctetNo>(53 + (ND-1)*4 + (NF-1)*4) - (56 + (ND-1)*4 + (NF-1)*4)</OctetNo>
 		<Contents_en>Scaled values of wave frequencies</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>161</noteIDs>
+		<noteIDs>T161</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -42665,7 +42665,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -42935,7 +42935,7 @@
 		<OctetNo>14-17</OctetNo>
 		<Contents_en>Scaled value of lower wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -42955,7 +42955,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Scaled value of upper wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -42995,7 +42995,7 @@
 		<OctetNo>26-27</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -43225,7 +43225,7 @@
 		<OctetNo>66-69</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,96</noteIDs>
+		<noteIDs>T7,T96</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -43315,7 +43315,7 @@
 		<OctetNo>14-17</OctetNo>
 		<Contents_en>Scaled value of lower wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -43335,7 +43335,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Scaled value of upper wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -43375,7 +43375,7 @@
 		<OctetNo>26-27</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -43635,7 +43635,7 @@
 		<OctetNo>75-78</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,96</noteIDs>
+		<noteIDs>T7,T96</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -46705,7 +46705,7 @@
 		<OctetNo>17-18</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -46835,7 +46835,7 @@
 		<OctetNo>46-47</OctetNo>
 		<Contents_en>Year of model version date</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>127</noteIDs>
+		<noteIDs>T127</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -46975,7 +46975,7 @@
 		<OctetNo>17-18</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -47005,7 +47005,7 @@
 		<OctetNo>21-24</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 20</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -47105,7 +47105,7 @@
 		<OctetNo>46-47</OctetNo>
 		<Contents_en>Year of model version date</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>127</noteIDs>
+		<noteIDs>T127</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -47295,7 +47295,7 @@
 		<OctetNo>73-76</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 4 and 5)</Note_en>
-		<noteIDs>7,99</noteIDs>
+		<noteIDs>T7,T99</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -47375,7 +47375,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -47505,7 +47505,7 @@
 		<OctetNo>44-45</OctetNo>
 		<Contents_en>Year of model version date</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>127</noteIDs>
+		<noteIDs>T127</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -47635,7 +47635,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -47665,7 +47665,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -47765,7 +47765,7 @@
 		<OctetNo>44-45</OctetNo>
 		<Contents_en>Year of model version date</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>127</noteIDs>
+		<noteIDs>T127</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -47955,7 +47955,7 @@
 		<OctetNo>71-74</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 4 and 5)</Note_en>
-		<noteIDs>7,99</noteIDs>
+		<noteIDs>T7,T99</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -48165,7 +48165,7 @@
 		<OctetNo>39-40</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -48605,7 +48605,7 @@
 		<OctetNo>39-40</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -49085,7 +49085,7 @@
 		<OctetNo>40-41</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -49535,7 +49535,7 @@
 		<OctetNo>40-41</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -49865,7 +49865,7 @@
 		<OctetNo>14-17</OctetNo>
 		<Contents_en>Scaled value of lower wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -49885,7 +49885,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Scaled value of upper wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -49925,7 +49925,7 @@
 		<OctetNo>26-27</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -50105,7 +50105,7 @@
 		<OctetNo>14-17</OctetNo>
 		<Contents_en>Scaled value of lower wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -50125,7 +50125,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Scaled value of upper wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -50165,7 +50165,7 @@
 		<OctetNo>26-27</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -50415,7 +50415,7 @@
 		<OctetNo>71-74</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,96</noteIDs>
+		<noteIDs>T7,T96</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -50485,7 +50485,7 @@
 		<OctetNo>14-17</OctetNo>
 		<Contents_en>Scaled value of lower wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -50505,7 +50505,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Scaled value of upper wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -50545,7 +50545,7 @@
 		<OctetNo>26-27</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -50795,7 +50795,7 @@
 		<OctetNo>14-17</OctetNo>
 		<Contents_en>Scaled value of lower wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -50815,7 +50815,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Scaled value of upper wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -50855,7 +50855,7 @@
 		<OctetNo>26-27</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -51175,7 +51175,7 @@
 		<OctetNo>84-87</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,96</noteIDs>
+		<noteIDs>T7,T96</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -51245,7 +51245,7 @@
 		<OctetNo>14-17</OctetNo>
 		<Contents_en>Scaled value of lower wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -51265,7 +51265,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Scaled value of upper wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -51305,7 +51305,7 @@
 		<OctetNo>26-27</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -51485,7 +51485,7 @@
 		<OctetNo>14-17</OctetNo>
 		<Contents_en>Scaled value of lower wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -51505,7 +51505,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Scaled value of upper wave period limit</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>163</noteIDs>
+		<noteIDs>T163</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -51545,7 +51545,7 @@
 		<OctetNo>26-27</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -51795,7 +51795,7 @@
 		<OctetNo>70-73</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,96</noteIDs>
+		<noteIDs>T7,T96</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -51885,7 +51885,7 @@
 		<OctetNo>17-18</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -52085,7 +52085,7 @@
 		<OctetNo>17-18</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -52115,7 +52115,7 @@
 		<OctetNo>21-24</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 20</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -52335,7 +52335,7 @@
 		<OctetNo>62-65</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,100</noteIDs>
+		<noteIDs>T7,T100</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -52475,7 +52475,7 @@
 		<OctetNo>28-29</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -52755,7 +52755,7 @@
 		<OctetNo>39-40</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -52945,7 +52945,7 @@
 		<OctetNo>18-19</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -53155,7 +53155,7 @@
 		<OctetNo>18-19</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -53185,7 +53185,7 @@
 		<OctetNo>22-25</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 21</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -53405,7 +53405,7 @@
 		<OctetNo>63-66</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,101</noteIDs>
+		<noteIDs>T7,T101</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -53605,7 +53605,7 @@
 		<OctetNo>40-41</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -53865,7 +53865,7 @@
 		<OctetNo>29-30</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -53895,7 +53895,7 @@
 		<OctetNo>33-36</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 32</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -54115,7 +54115,7 @@
 		<OctetNo>74-77</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,110</noteIDs>
+		<noteIDs>T7,T110</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -54275,7 +54275,7 @@
 		<OctetNo>28-29</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -54305,7 +54305,7 @@
 		<OctetNo>32-35</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 32</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -54525,7 +54525,7 @@
 		<OctetNo>73-76</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,110</noteIDs>
+		<noteIDs>T7,T110</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -54735,7 +54735,7 @@
 		<OctetNo>39-40</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -54765,7 +54765,7 @@
 		<OctetNo>43-46</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 42</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -54985,7 +54985,7 @@
 		<OctetNo>84-87</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,110</noteIDs>
+		<noteIDs>T7,T110</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -55205,7 +55205,7 @@
 		<OctetNo>40-41</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -55235,7 +55235,7 @@
 		<OctetNo>44-47</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 43</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -55455,7 +55455,7 @@
 		<OctetNo>85-88</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,110</noteIDs>
+		<noteIDs>T7,T110</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -55545,7 +55545,7 @@
 		<OctetNo>17-18</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -55745,7 +55745,7 @@
 		<OctetNo>17-18</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -55775,7 +55775,7 @@
 		<OctetNo>21-24</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 20</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -55995,7 +55995,7 @@
 		<OctetNo>61-64</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,100</noteIDs>
+		<noteIDs>T7,T100</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -56135,7 +56135,7 @@
 		<OctetNo>28-29</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -56415,7 +56415,7 @@
 		<OctetNo>39-40</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -56605,7 +56605,7 @@
 		<OctetNo>18-19</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -56815,7 +56815,7 @@
 		<OctetNo>18-19</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -56845,7 +56845,7 @@
 		<OctetNo>22-25</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 21</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -57065,7 +57065,7 @@
 		<OctetNo>62-65</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,101</noteIDs>
+		<noteIDs>T7,T101</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -57265,7 +57265,7 @@
 		<OctetNo>40-41</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -57525,7 +57525,7 @@
 		<OctetNo>29-30</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -57555,7 +57555,7 @@
 		<OctetNo>33-36</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 32</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -57775,7 +57775,7 @@
 		<OctetNo>73-76</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,110</noteIDs>
+		<noteIDs>T7,T110</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -57935,7 +57935,7 @@
 		<OctetNo>28-29</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -57965,7 +57965,7 @@
 		<OctetNo>32-35</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 32</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -58185,7 +58185,7 @@
 		<OctetNo>72-75</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,110</noteIDs>
+		<noteIDs>T7,T110</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -58395,7 +58395,7 @@
 		<OctetNo>39-40</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -58425,7 +58425,7 @@
 		<OctetNo>43-46</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 42</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -58645,7 +58645,7 @@
 		<OctetNo>83-86</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,110</noteIDs>
+		<noteIDs>T7,T110</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -58865,7 +58865,7 @@
 		<OctetNo>40-41</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -58895,7 +58895,7 @@
 		<OctetNo>44-47</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 43</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -59115,7 +59115,7 @@
 		<OctetNo>84-87</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,110</noteIDs>
+		<noteIDs>T7,T110</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -59205,7 +59205,7 @@
 		<OctetNo>17-18</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -59475,7 +59475,7 @@
 		<OctetNo>17-18</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -59505,7 +59505,7 @@
 		<OctetNo>21-24</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 20</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -59795,7 +59795,7 @@
 		<OctetNo>75-78</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,100</noteIDs>
+		<noteIDs>T7,T100</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -59935,7 +59935,7 @@
 		<OctetNo>28-29</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -60285,7 +60285,7 @@
 		<OctetNo>39-40</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -60545,7 +60545,7 @@
 		<OctetNo>18-19</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -60825,7 +60825,7 @@
 		<OctetNo>18-19</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -60855,7 +60855,7 @@
 		<OctetNo>22-25</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 21</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -61145,7 +61145,7 @@
 		<OctetNo>76-79</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,101</noteIDs>
+		<noteIDs>T7,T101</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -61345,7 +61345,7 @@
 		<OctetNo>40-41</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -61675,7 +61675,7 @@
 		<OctetNo>29-30</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -61705,7 +61705,7 @@
 		<OctetNo>33-36</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 32</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -61995,7 +61995,7 @@
 		<OctetNo>87-90</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,110</noteIDs>
+		<noteIDs>T7,T110</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -62155,7 +62155,7 @@
 		<OctetNo>28-29</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -62185,7 +62185,7 @@
 		<OctetNo>32-35</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 32</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -62475,7 +62475,7 @@
 		<OctetNo>86-89</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,110</noteIDs>
+		<noteIDs>T7,T110</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -62685,7 +62685,7 @@
 		<OctetNo>39-40</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -62715,7 +62715,7 @@
 		<OctetNo>43-46</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 42</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -63005,7 +63005,7 @@
 		<OctetNo>97-100</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,110</noteIDs>
+		<noteIDs>T7,T110</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -63225,7 +63225,7 @@
 		<OctetNo>40-41</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -63255,7 +63255,7 @@
 		<OctetNo>44-47</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 43</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -63545,7 +63545,7 @@
 		<OctetNo>98-101</OctetNo>
 		<Contents_en>Time increment between successive fields in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,110</noteIDs>
+		<noteIDs>T7,T110</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -63595,7 +63595,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -63605,7 +63605,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Common Code table C-11 and Note 2)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -63615,7 +63615,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -63655,7 +63655,7 @@
 		<OctetNo>20-21</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -63815,7 +63815,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -63825,7 +63825,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Common Code table C-11 and Note 2)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -63835,7 +63835,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -63875,7 +63875,7 @@
 		<OctetNo>20-21</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -63905,7 +63905,7 @@
 		<OctetNo>24-27</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 23</Contents_en>
 		<Note_en>(see Note 5)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -64125,7 +64125,7 @@
 		<OctetNo>65-68</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 6 and 7)</Note_en>
-		<noteIDs>7,102</noteIDs>
+		<noteIDs>T7,T102</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -64175,7 +64175,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -64185,7 +64185,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Common Code table C-11 and Note 2)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -64195,7 +64195,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -64235,7 +64235,7 @@
 		<OctetNo>20-21</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -64465,7 +64465,7 @@
 		<OctetNo>12-13</OctetNo>
 		<Contents_en>Input process identifier</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>82</noteIDs>
+		<noteIDs>T82</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -64475,7 +64475,7 @@
 		<OctetNo>14-15</OctetNo>
 		<Contents_en>Input originating centre</Contents_en>
 		<Note_en>(see Common Code table C-11 and Note 2)</Note_en>
-		<noteIDs>81</noteIDs>
+		<noteIDs>T81</noteIDs>
 		<codeTable>CCT-11</codeTable>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -64485,7 +64485,7 @@
 		<OctetNo>16</OctetNo>
 		<Contents_en>Type of post-processing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>126</noteIDs>
+		<noteIDs>T126</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -64525,7 +64525,7 @@
 		<OctetNo>20-21</OctetNo>
 		<Contents_en>Hours after reference time of data cut-off</Contents_en>
 		<Note_en>(see Note 4)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -64555,7 +64555,7 @@
 		<OctetNo>24-27</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 23</Contents_en>
 		<Note_en>(see Note 5)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -64845,7 +64845,7 @@
 		<OctetNo>78-81</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 6 and 7)</Note_en>
-		<noteIDs>7,102</noteIDs>
+		<noteIDs>T7,T102</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -64935,7 +64935,7 @@
 		<OctetNo>(15+19(nb-1))-(16+19(nb-1))</OctetNo>
 		<Contents_en>Satellite series of band nb (code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -64945,7 +64945,7 @@
 		<OctetNo>(17+19(nb-1))-(18+19(nb-1))</OctetNo>
 		<Contents_en>Satellite numbers of band nb (code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -64955,7 +64955,7 @@
 		<OctetNo>(19+19(nb-1))-(20+19(nb-1))</OctetNo>
 		<Contents_en>Instrument types of band nb (code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -65085,7 +65085,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -65135,7 +65135,7 @@
 		<OctetNo>(24+19(nb-1))-(25+19(nb-1))</OctetNo>
 		<Contents_en>Satellite series of band nb (Code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -65145,7 +65145,7 @@
 		<OctetNo>(26+19(nb-1))-(27+19(nb-1))</OctetNo>
 		<Contents_en>Satellite number of band nb (Code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -65155,7 +65155,7 @@
 		<OctetNo>(28+19(nb-1))-(29+19(nb-1))</OctetNo>
 		<Contents_en>Instrument types of band nb (Code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -65285,7 +65285,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -65525,7 +65525,7 @@
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -65555,7 +65555,7 @@
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>111</noteIDs>
+		<noteIDs>T111</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -65825,7 +65825,7 @@
 		<OctetNo>(72+19(nb-1)+12(i-1))-(75+19(nb-1)+12(i-1))</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Notes 3 and 4)</Note_en>
-		<noteIDs>7,98</noteIDs>
+		<noteIDs>T7,T98</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -65905,7 +65905,7 @@
 		<OctetNo>(16+19(nb-1))-(17+19(nb-1))</OctetNo>
 		<Contents_en>Satellite series of band nb (code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -65915,7 +65915,7 @@
 		<OctetNo>(18+19(nb-1))-(19+19(nb-1))</OctetNo>
 		<Contents_en>Satellite numbers of band nb (code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -65925,7 +65925,7 @@
 		<OctetNo>(20+19(nb-1))-(21+19(nb-1))</OctetNo>
 		<Contents_en>Instrument types of band nb (code table defined by originating/generating centre)</Contents_en>
 		<Note_en>(see Note)</Note_en>
-		<noteIDs>14</noteIDs>
+		<noteIDs>T14</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -72697,7 +72697,7 @@ time</Title_en>
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -72787,7 +72787,7 @@ time</Title_en>
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -72887,7 +72887,7 @@ time</Title_en>
 		<OctetNo>35-38</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>7</noteIDs>
+		<noteIDs>T7</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -72947,7 +72947,7 @@ time</Title_en>
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -73097,7 +73097,7 @@ time</Title_en>
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -73247,7 +73247,7 @@ time</Title_en>
 		<OctetNo>15-16</OctetNo>
 		<Contents_en>Hours of observational data cut-off after reference time</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>33</noteIDs>
+		<noteIDs>T33</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -73277,7 +73277,7 @@ time</Title_en>
 		<OctetNo>19-22</OctetNo>
 		<Contents_en>Forecast time in units defined by octet 18</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>63</noteIDs>
+		<noteIDs>T63</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -73407,7 +73407,7 @@ time</Title_en>
 		<OctetNo>47-50</OctetNo>
 		<Contents_en>Time increment between successive fields, in units defined by the previous octet</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>7</noteIDs>
+		<noteIDs>T7</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Experimental</Status>
@@ -73657,7 +73657,7 @@ time</Title_en>
 		<OctetNo>36</OctetNo>
 		<Contents_en>Reference for group widths</Contents_en>
 		<Note_en>(see Note 12)</Note_en>
-		<noteIDs>79</noteIDs>
+		<noteIDs>T79</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -73677,7 +73677,7 @@ time</Title_en>
 		<OctetNo>38-41</OctetNo>
 		<Contents_en>Reference for group lengths</Contents_en>
 		<Note_en>(see Note 13)</Note_en>
-		<noteIDs>78</noteIDs>
+		<noteIDs>T78</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -73687,7 +73687,7 @@ time</Title_en>
 		<OctetNo>42</OctetNo>
 		<Contents_en>Length increment for the group lengths</Contents_en>
 		<Note_en>(see Note 14)</Note_en>
-		<noteIDs>76</noteIDs>
+		<noteIDs>T76</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -73787,7 +73787,7 @@ time</Title_en>
 		<OctetNo>20</OctetNo>
 		<Contents_en>Number of bits required to hold the resulting scaled and referenced data values (i.e. depth of the greyscale image)</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>84</noteIDs>
+		<noteIDs>T84</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -73817,7 +73817,7 @@ time</Title_en>
 		<OctetNo>23</OctetNo>
 		<Contents_en>Target compression ratio, M:1 (with respect to the bit-depth specified in octet 20), when octet 22 indicates lossy compression. Otherwise, set to missing</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>74</noteIDs>
+		<noteIDs>T74</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -73857,7 +73857,7 @@ time</Title_en>
 		<OctetNo>20</OctetNo>
 		<Contents_en>Number of bits required to hold the resulting scaled and referenced data values (i.e. depth of the image)</Contents_en>
 		<Note_en>(see Note 2)</Note_en>
-		<noteIDs>62</noteIDs>
+		<noteIDs>T62</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -73907,7 +73907,7 @@ time</Title_en>
 		<OctetNo>20</OctetNo>
 		<Contents_en>Number of bits required to hold the resulting scaled and referenced data values</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>83</noteIDs>
+		<noteIDs>T83</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -73927,7 +73927,7 @@ time</Title_en>
 		<OctetNo>22</OctetNo>
 		<Contents_en>CCSDS compression options mask</Contents_en>
 		<Note_en>(see Note 3)</Note_en>
-		<noteIDs>48</noteIDs>
+		<noteIDs>T48</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -74027,7 +74027,7 @@ time</Title_en>
 		<OctetNo>25-26</OctetNo>
 		<Contents_en>JS - pentagonal resolution parameter of the unpacked subset</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>119</noteIDs>
+		<noteIDs>T119</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -74037,7 +74037,7 @@ time</Title_en>
 		<OctetNo>27-28</OctetNo>
 		<Contents_en>KS - pentagonal resolution parameter of the unpacked subset</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>119</noteIDs>
+		<noteIDs>T119</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -74047,7 +74047,7 @@ time</Title_en>
 		<OctetNo>29-30</OctetNo>
 		<Contents_en>MS - pentagonal resolution parameter of the unpacked subset</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>119</noteIDs>
+		<noteIDs>T119</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -74057,7 +74057,7 @@ time</Title_en>
 		<OctetNo>31-34</OctetNo>
 		<Contents_en>TS - total number of values in the unpacked subset</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>119</noteIDs>
+		<noteIDs>T119</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -74147,7 +74147,7 @@ time</Title_en>
 		<OctetNo>27-28</OctetNo>
 		<Contents_en>NS - bi-Fourier resolution parameter of the unpacked subset</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>120</noteIDs>
+		<noteIDs>T120</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -74157,7 +74157,7 @@ time</Title_en>
 		<OctetNo>29-30</OctetNo>
 		<Contents_en>MS - bi-Fourier resolution parameter of the unpacked subset</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>120</noteIDs>
+		<noteIDs>T120</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -74167,7 +74167,7 @@ time</Title_en>
 		<OctetNo>31-34</OctetNo>
 		<Contents_en>TS - total number of values in the unpacked subset</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>120</noteIDs>
+		<noteIDs>T120</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -74317,7 +74317,7 @@ time</Title_en>
 		<OctetNo>[yy+1]-zz</OctetNo>
 		<Contents_en>NG scaled group lengths, each of which is encoded using the number of bits specified in octet 47 of data representation template 5.2. Bits set to zero shall be appended as necessary to ensure this sequence of numbers ends on an octet boundary</Contents_en>
 		<Note_en>(see Note 5)</Note_en>
-		<noteIDs>76</noteIDs>
+		<noteIDs>T76</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -74367,7 +74367,7 @@ time</Title_en>
 		<OctetNo>6-ww</OctetNo>
 		<Contents_en>First value(s) of original (undifferenced) scaled data values, followed by the overall minimum of the differences. The number of values stored is 1 greater than the order of differentiation, and the field width is described at octet 49 of data representation template 5.3</Contents_en>
 		<Note_en>(see Note 1)</Note_en>
-		<noteIDs>64</noteIDs>
+		<noteIDs>T64</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
