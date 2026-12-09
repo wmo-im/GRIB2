@@ -166,7 +166,7 @@ Code table 3.2 - Shape of the reference system,,1,,Earth assumed spherical with 
 Code table 3.2 - Shape of the reference system,,2,,"Earth assumed oblate spheroid with size as determined by IAU in 1965 (major axis = 6 378 160.0 m, minor axis = 6 356 775.0 m, f = 1/297.0)",,,,Operational
 Code table 3.2 - Shape of the reference system,,3,,Earth assumed oblate spheroid with major and minor axes specified (in km) by data producer,(see Note 2),121,,Operational
 Code table 3.2 - Shape of the reference system,,4,,"Earth assumed oblate spheroid as defined in IAG-GRS80 model (major axis = 6 378 137.0 m, minor axis = 6 356 752.314 m, f = 1/298.257 222 101)",,,,Operational
-Code table 3.2 - Shape of the reference system,,5,,Earth assumed represented by WGS-84 (as used by ICAO since 1998),,(see Note 1),117,Operational
+Code table 3.2 - Shape of the reference system,,5,,Earth assumed represented by WGS-84 (as used by ICAO since 1998),(see Note 1),117,,Operational
 Code table 3.2 - Shape of the reference system,,6,,Earth assumed spherical with radius of 6 371 229.0 m,(see Note 2),121,,Operational
 Code table 3.2 - Shape of the reference system,,7,,Earth assumed oblate spheroid with major or minor axes specified (in m) by data producer,(see Note 2),121,,Operational
 Code table 3.2 - Shape of the reference system,,8,,"Earth model assumed spherical with radius of 6 371 200 m, but the horizontal datum of the resulting latitude/longitude field is the WGS-84 reference frame",,,,Operational
@@ -204,7 +204,7 @@ Flag table 3.5 - Projection centre,,1,0,North Pole is on the projection plane,,,
 Flag table 3.5 - Projection centre,,1,1,South Pole is on the projection plane,,,,Operational
 Flag table 3.5 - Projection centre,,2,0,Only one projection centre is used,,,,Operational
 Flag table 3.5 - Projection centre,,2,1,Projection is bipolar and symmetric,,,,Operational
-Code table 3.6 - Spectral data representation type,,1,,(see separate doc or pdf file),(Code table 3.6),,,Operational
+Code table 3.6 - Spectral data representation type,,1,,(see separate doc or pdf file),,,,Operational
 Code table 3.6 - Spectral data representation type,,2,,Bi-Fourier representation,,,,Operational
 Code table 3.7 - Spectral data representation mode,,0,,Reserved,,,,Operational
 Code table 3.7 - Spectral data representation mode,,1,,(see separate doc or pdf file),(see Note),116,,Operational
@@ -2316,7 +2316,7 @@ Code table 4.5 - Fixed surface types and units,,111,,Eta level,(see Note 1),85,-
 Code table 4.5 - Fixed surface types and units,,112,,Reserved,,,,Operational
 Code table 4.5 - Fixed surface types and units,,113,,Logarithmic hybrid level,,,,Operational
 Code table 4.5 - Fixed surface types and units,,114,,Snow level,,,Numeric,Operational
-Code table 4.5 - Fixed surface types and units,,115,,Sigma height level,(see Note 4),74,-,Operational
+Code table 4.5 - Fixed surface types and units,,115,,Sigma height level,(see Note 4),75,-,Operational
 Code table 4.5 - Fixed surface types and units,,116,,Reserved,,,,Operational
 Code table 4.5 - Fixed surface types and units,,117,,Mixed layer depth,,,m,Operational
 Code table 4.5 - Fixed surface types and units,,118,,Hybrid height level,(see Note 2),54,-,Operational
