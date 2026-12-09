@@ -3995,7 +3995,7 @@
 		<OctetNo>32-35</OctetNo>
 		<Contents_en>nsides - number of sides within a rhomboid shape</Contents_en>
 		<Note_en>(see note 1)</Note_en>
-		<noteIDs>197a</noteIDs>
+		<noteIDs>T166</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -4005,7 +4005,7 @@
 		<OctetNo>36-39</OctetNo>
 		<Contents_en>Lo - Longitude of the centre line of the first rhomboid</Contents_en>
 		<Note_en>(see note 2)</Note_en>
-		<noteIDs>197b</noteIDs>
+		<noteIDs>T167</noteIDs>
 		<codeTable/>
 		<flagTable/>
 		<Status>Operational</Status>
@@ -15273,8 +15273,8 @@
 	<GRIB2_Template_en>
 		<Title_en>Product definition template 4.59 - individual ensemble forecast, control and perturbed, at a horizontal level or in a horizontal layer at a point in time for spatio-temporal changing tile parameters</Title_en>
 		<OctetNo>17</OctetNo>
-		<Contents_en>Attribute of tile (see Code table 4.241)) (A = {A(1),…, A(NAT(ITN))})</Contents_en>
-		<Note_en>(see Note 1)</Note_en>
+		<Contents_en>Attribute of tile (A = {A(1),…, A(NAT(ITN))})</Contents_en>
+		<Note_en>(see Code table 4.241 and Note 1)</Note_en>
 		<noteIDs>T58</noteIDs>
 		<codeTable>4.241</codeTable>
 		<flagTable/>
@@ -35943,8 +35943,8 @@
 	<GRIB2_Template_en>
 		<Title_en>Product definition template 4.126 - Average, accumulation, or extreme values or other statistically processed values at a horizontal level or in a horizontal layer in a continuous or non-continuous time interval for radionuclides</Title_en>
 		<OctetNo>10</OctetNo>
-		<Contents_en>Parameter category (see Code table 4.1)</Contents_en>
-		<Note_en/>
+		<Contents_en>Parameter category</Contents_en>
+		<Note_en> (see Code table 4.1)</Note_en>
 		<noteIDs/>
 		<codeTable>4.1</codeTable>
 		<flagTable/>
@@ -35953,8 +35953,8 @@
 	<GRIB2_Template_en>
 		<Title_en>Product definition template 4.126 - Average, accumulation, or extreme values or other statistically processed values at a horizontal level or in a horizontal layer in a continuous or non-continuous time interval for radionuclides</Title_en>
 		<OctetNo>11</OctetNo>
-		<Contents_en>Parameter number (see Code table 4.2)</Contents_en>
-		<Note_en/>
+		<Contents_en>Parameter number</Contents_en>
+		<Note_en> (see Code table 4.2)</Note_en>
 		<noteIDs/>
 		<codeTable>4.2</codeTable>
 		<flagTable/>
@@ -35963,8 +35963,8 @@
 	<GRIB2_Template_en>
 		<Title_en>Product definition template 4.126 - Average, accumulation, or extreme values or other statistically processed values at a horizontal level or in a horizontal layer in a continuous or non-continuous time interval for radionuclides</Title_en>
 		<OctetNo>12-13</OctetNo>
-		<Contents_en>Atmospheric chemical constituent type (see Code table 4.230)</Contents_en>
-		<Note_en/>
+		<Contents_en>Atmospheric chemical constituent type</Contents_en>
+		<Note_en> (see Code table 4.230)</Note_en>
 		<noteIDs/>
 		<codeTable>4.230</codeTable>
 		<flagTable/>
@@ -35973,8 +35973,8 @@
 	<GRIB2_Template_en>
 		<Title_en>Product definition template 4.126 - Average, accumulation, or extreme values or other statistically processed values at a horizontal level or in a horizontal layer in a continuous or non-continuous time interval for radionuclides</Title_en>
 		<OctetNo>14</OctetNo>
-		<Contents_en>Source or sink (see Code table 4.238)</Contents_en>
-		<Note_en/>
+		<Contents_en>Source or sink</Contents_en>
+		<Note_en> (see Code table 4.238)</Note_en>
 		<noteIDs/>
 		<codeTable>4.238</codeTable>
 		<flagTable/>
@@ -36004,7 +36004,7 @@
 		<Title_en>Product definition template 4.126 - Average, accumulation, or extreme values or other statistically processed values at a horizontal level or in a horizontal layer in a continuous or non-continuous time interval for radionuclides</Title_en>
 		<OctetNo>19-20</OctetNo>
 		<Contents_en>Scenario origin</Contents_en>
-		<Note_en>(See Code table 4.335)</Note_en>
+		<Note_en>(see Code table 4.335)</Note_en>
 		<noteIDs/>
 		<codeTable>4.335</codeTable>
 		<flagTable/>
@@ -36014,7 +36014,7 @@
 		<Title_en>Product definition template 4.126 - Average, accumulation, or extreme values or other statistically processed values at a horizontal level or in a horizontal layer in a continuous or non-continuous time interval for radionuclides</Title_en>
 		<OctetNo>21-22</OctetNo>
 		<Contents_en>NWP used</Contents_en>
-		<Note_en>(See Code table 4.336)</Note_en>
+		<Note_en>(see Code table 4.336)</Note_en>
 		<noteIDs/>
 		<codeTable>4.336</codeTable>
 		<flagTable/>
@@ -36143,8 +36143,8 @@
 	<GRIB2_Template_en>
 		<Title_en>Product definition template 4.126 - Average, accumulation, or extreme values or other statistically processed values at a horizontal level or in a horizontal layer in a continuous or non-continuous time interval for radionuclides</Title_en>
 		<OctetNo>37</OctetNo>
-		<Contents_en>Type of generating process (see Code table 4.3)</Contents_en>
-		<Note_en/>
+		<Contents_en>Type of generating process</Contents_en>
+		<Note_en>(see Code table 4.3)</Note_en>
 		<noteIDs/>
 		<codeTable>4.3</codeTable>
 		<flagTable/>
@@ -36193,8 +36193,8 @@
 	<GRIB2_Template_en>
 		<Title_en>Product definition template 4.126 - Average, accumulation, or extreme values or other statistically processed values at a horizontal level or in a horizontal layer in a continuous or non-continuous time interval for radionuclides</Title_en>
 		<OctetNo>43</OctetNo>
-		<Contents_en>Indicator of unit of time range (see Code table 4.4)</Contents_en>
-		<Note_en/>
+		<Contents_en>Indicator of unit of time range</Contents_en>
+		<Note_en>(see Code table 4.4)</Note_en>
 		<noteIDs/>
 		<codeTable>4.4</codeTable>
 		<flagTable/>
@@ -36213,8 +36213,8 @@
 	<GRIB2_Template_en>
 		<Title_en>Product definition template 4.126 - Average, accumulation, or extreme values or other statistically processed values at a horizontal level or in a horizontal layer in a continuous or non-continuous time interval for radionuclides</Title_en>
 		<OctetNo>48</OctetNo>
-		<Contents_en>Type of first fixed surface (see Code table 4.5)</Contents_en>
-		<Note_en/>
+		<Contents_en>Type of first fixed surface</Contents_en>
+		<Note_en>(see Code table 4.5)</Note_en>
 		<noteIDs/>
 		<codeTable>4.5</codeTable>
 		<flagTable/>
@@ -36243,8 +36243,8 @@
 	<GRIB2_Template_en>
 		<Title_en>Product definition template 4.126 - Average, accumulation, or extreme values or other statistically processed values at a horizontal level or in a horizontal layer in a continuous or non-continuous time interval for radionuclides</Title_en>
 		<OctetNo>54</OctetNo>
-		<Contents_en>Type of second fixed surface (see Code table 4.5)</Contents_en>
-		<Note_en/>
+		<Contents_en>Type of second fixed surface</Contents_en>
+		<Note_en>(see Code table 4.5)</Note_en>
 		<noteIDs/>
 		<codeTable>4.5</codeTable>
 		<flagTable/>

@@ -3079,8 +3079,8 @@ Code table 4.250 - Drainage direction,,10-191,,Reserved,,,,Operational
 Code table 4.250 - Drainage direction,,192-254,,Reserved for local use,,,,Operational
 Code table 4.250 - Drainage direction,,255,,Missing,,,,Operational
 Code table 4.251 - Wave direction and frequency formulae,,0,,Undefined sequence,,,,Operational
-Code table 4.251 - Wave direction and frequency formulae,,1,,Geometric sequence,(see Note 1),CF159,,Operational
-Code table 4.251 - Wave direction and frequency formulae,,2,,Arithmetic sequence,(see Note 2),CF160,,Operational
+Code table 4.251 - Wave direction and frequency formulae,,1,,Geometric sequence,(see Note 1),CFnew1,,Operational
+Code table 4.251 - Wave direction and frequency formulae,,2,,Arithmetic sequence,(see Note 2),CFnew2,,Operational
 Code table 4.251 - Wave direction and frequency formulae,,3-191,,Reserved,,,,Operational
 Code table 4.251 - Wave direction and frequency formulae,,192-254,,Reserved for local use,,,,Operational
 Code table 4.251 - Wave direction and frequency formulae,,255,,Missing,,,,Operational
