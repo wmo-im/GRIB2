@@ -54,7 +54,7 @@ tmp-id,Fixed surface types and units,,111,,Eta level,(see Note 1),85,-,Operation
 tmp-id,Fixed surface types and units,,112,,Reserved,,,,Operational
 tmp-id,Fixed surface types and units,,113,,Logarithmic hybrid level,,,,Operational
 tmp-id,Fixed surface types and units,,114,,Snow level,,,Numeric,Operational
-tmp-id,Fixed surface types and units,,115,,Sigma height level,(see Note 4),74,-,Operational
+tmp-id,Fixed surface types and units,,115,,Sigma height level,(see Note 4),75,-,Operational
 tmp-id,Fixed surface types and units,,116,,Reserved,,,,Operational
 tmp-id,Fixed surface types and units,,117,,Mixed layer depth,,,m,Operational
 tmp-id,Fixed surface types and units,,118,,Hybrid height level,(see Note 2),54,-,Operational
