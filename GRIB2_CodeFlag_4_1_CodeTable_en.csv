@@ -7,11 +7,11 @@ tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorolo
 tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,5,,Long-wave radiation,,,,Operational
 tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,6,,Cloud,,,,Operational
 tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,7,,Thermodynamic stability indices,,,,Operational
-tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,8,,Kinematic stability indices,(see Note),46,,Deprecated
-tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,9,,Temperature probabilities,(see Note),46,,Deprecated
-tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,10,,Moisture probabilities,(see Note),46,,Deprecated
-tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,11,,Momentum probabilities,(see Note),46,,Deprecated
-tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,12,,Mass probabilities,(see Note),46,,Deprecated
+tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,8,,Kinematic stability indices,(see Note),CF46,,Deprecated
+tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,9,,Temperature probabilities,(see Note),CF46,,Deprecated
+tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,10,,Moisture probabilities,(see Note),CF46,,Deprecated
+tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,11,,Momentum probabilities,(see Note),CF46,,Deprecated
+tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,12,,Mass probabilities,(see Note),CF46,,Deprecated
 tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,13,,Aerosols,,,,Operational
 tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,14,,"Trace gases (e.g. ozone, CO2)",,,,Operational
 tmp-id,Parameter category by product discipline,Product discipline 0 - Meteorological products,15,,Radar,,,,Operational
@@ -44,8 +44,8 @@ tmp-id,Parameter category by product discipline,Product discipline 2 - Land surf
 tmp-id,Parameter category by product discipline,Product discipline 2 - Land surface products,8-191,,Reserved,,,,Operational
 tmp-id,Parameter category by product discipline,Product discipline 2 - Land surface products,192-254,,Reserved for local use,,,,Operational
 tmp-id,Parameter category by product discipline,Product discipline 2 - Land surface products,255,,Missing,,,,Operational
-tmp-id,Parameter category by product discipline,"Product discipline 3 - Satellite remote sensing products (formerly ""Space products"")",0,,Image format products,(see Note 1),40,,Operational
-tmp-id,Parameter category by product discipline,"Product discipline 3 - Satellite remote sensing products (formerly ""Space products"")",1,,Quantitative products,(see Note 2),39,,Operational
+tmp-id,Parameter category by product discipline,"Product discipline 3 - Satellite remote sensing products (formerly ""Space products"")",0,,Image format products,(see Note 1),CF40,,Operational
+tmp-id,Parameter category by product discipline,"Product discipline 3 - Satellite remote sensing products (formerly ""Space products"")",1,,Quantitative products,(see Note 2),CF39,,Operational
 tmp-id,Parameter category by product discipline,"Product discipline 3 - Satellite remote sensing products (formerly ""Space products"")",2,,Cloud properties,,,,Operational
 tmp-id,Parameter category by product discipline,"Product discipline 3 - Satellite remote sensing products (formerly ""Space products"")",3,,Flight rule conditions,,,,Operational
 tmp-id,Parameter category by product discipline,"Product discipline 3 - Satellite remote sensing products (formerly ""Space products"")",4,,Volcanic ash,,,,Operational

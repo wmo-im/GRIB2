@@ -10,11 +10,11 @@ tmp-id,Albers equal area,31-34,4,Nx - number of points along the x-axis,,,,,Oper
 tmp-id,Albers equal area,35-38,4,Ny - number of points along the y-axis,,,,,Operational
 tmp-id,Albers equal area,39-42,4,La1 - latitude of first grid point,,,,,Operational
 tmp-id,Albers equal area,43-46,4,Lo1 - longitude of first grid point,,,,,Operational
-tmp-id,Albers equal area,47,1,Resolution and component flags,(see Note 3 and Flag table 3.3),114,,3.3,Operational
+tmp-id,Albers equal area,47,1,Resolution and component flags,(see Note 3 and Flag table 3.3),T114,,3.3,Operational
 tmp-id,Albers equal area,48-51,4,LaD - latitude where Dx and Dy are specified,,,,,Operational
-tmp-id,Albers equal area,52-55,4,LoV - longitude of meridian parallel to y-axis along which latitude increases as the y-coordinate increases,(see Note 4),51,,,Operational
-tmp-id,Albers equal area,56-59,4,Dx - x-direction grid length,(see Note 1),28,,,Operational
-tmp-id,Albers equal area,60-63,4,Dy - y-direction grid length,(see Note 1),28,,,Operational
+tmp-id,Albers equal area,52-55,4,LoV - longitude of meridian parallel to y-axis along which latitude increases as the y-coordinate increases,(see Note 4),T51,,,Operational
+tmp-id,Albers equal area,56-59,4,Dx - x-direction grid length,(see Note 1),T28,,,Operational
+tmp-id,Albers equal area,60-63,4,Dy - y-direction grid length,(see Note 1),T28,,,Operational
 tmp-id,Albers equal area,64,1,Projection centre flag,(see Flag table 3.5),,,3.5,Operational
 tmp-id,Albers equal area,65,1,Scanning mode,(see Flag table 3.4),,,3.4,Operational
 tmp-id,Albers equal area,66-69,4,Latin 1 - first latitude from the pole at which the secant cone cuts the sphere,,,,,Operational

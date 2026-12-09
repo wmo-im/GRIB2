@@ -1,5 +1,5 @@
 ID,Title_en,OctetNo,OctetCount,Contents_en,Note_en,noteIDs,codeTable,flagTable,Status
-tmp-id,azimuth-range projection,15-18,4,Nb - number of data bins along radials,(see Note),1,,,Operational
+tmp-id,azimuth-range projection,15-18,4,Nb - number of data bins along radials,(see Note),T1,,,Operational
 tmp-id,azimuth-range projection,19-22,4,Nr - number of radials,,,,,Operational
 tmp-id,azimuth-range projection,23-26,4,La1 - latitude of centre point,,,,,Operational
 tmp-id,azimuth-range projection,27-30,4,Lo1 - longitude of centre point,,,,,Operational

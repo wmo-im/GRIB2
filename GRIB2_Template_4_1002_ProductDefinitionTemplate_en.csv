@@ -4,7 +4,7 @@ tmp-id,"cross-section of analysis and forecast, averaged or otherwise statistica
 tmp-id,"cross-section of analysis and forecast, averaged or otherwise statistically processed over latitude or longitude",12,1,Type of generating process,(see Code table 4.3),,4.3,,Experimental
 tmp-id,"cross-section of analysis and forecast, averaged or otherwise statistically processed over latitude or longitude",13,1,Background generating process identifier (defined by originating centre),,,,,Experimental
 tmp-id,"cross-section of analysis and forecast, averaged or otherwise statistically processed over latitude or longitude",14,1,Analysis or forecast generating process identifier (defined by originating centre),,,,,Experimental
-tmp-id,"cross-section of analysis and forecast, averaged or otherwise statistically processed over latitude or longitude",15-16,2,Hours of observational data cut-off after reference time,(see Note 2),33,,,Experimental
+tmp-id,"cross-section of analysis and forecast, averaged or otherwise statistically processed over latitude or longitude",15-16,2,Hours of observational data cut-off after reference time,(see Note 2),T33,,,Experimental
 tmp-id,"cross-section of analysis and forecast, averaged or otherwise statistically processed over latitude or longitude",17,1,Minutes of observational data cut-off after reference time,,,,,Experimental
 tmp-id,"cross-section of analysis and forecast, averaged or otherwise statistically processed over latitude or longitude",18,1,Indicator of unit of time range,(see Code table 4.4),,4.4,,Experimental
 tmp-id,"cross-section of analysis and forecast, averaged or otherwise statistically processed over latitude or longitude",19-22,4,Forecast time in units defined by octet 18,,,,,Experimental

@@ -15,7 +15,7 @@ tmp-id,Mercator,48-51,4,LaD - latitude(s) at which the Mercator projection inter
 tmp-id,Mercator,52-55,4,La2 - latitude of last grid point,,,,,Operational
 tmp-id,Mercator,56-59,4,Lo2 - longitude of last grid point,,,,,Operational
 tmp-id,Mercator,60,1,Scanning mode,(see Flag table 3.4),,,3.4,Operational
-tmp-id,Mercator,61-64,4,"Orientation of the grid, angle between i direction on the map and the Equator",(see Note 1),49,,,Operational
-tmp-id,Mercator,65-68,4,Di - longitudinal direction grid length,(see Note 2),28,,,Operational
-tmp-id,Mercator,69-72,4,Dj - latitudinal direction grid length,(see Note 2),28,,,Operational
-tmp-id,Mercator,73-nn,,List of number of points along each meridian or parallel,"(see Notes 4, 5 and 6)","4,124,136",,,Operational
+tmp-id,Mercator,61-64,4,"Orientation of the grid, angle between i direction on the map and the Equator",(see Note 1),T49,,,Operational
+tmp-id,Mercator,65-68,4,Di - longitudinal direction grid length,(see Note 2),T28,,,Operational
+tmp-id,Mercator,69-72,4,Dj - latitudinal direction grid length,(see Note 2),T28,,,Operational
+tmp-id,Mercator,73-nn,,List of number of points along each meridian or parallel,"(see Notes 4, 5 and 6)","T4,T124,T136",,,Operational

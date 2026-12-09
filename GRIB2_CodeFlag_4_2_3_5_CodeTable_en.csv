@@ -1,8 +1,8 @@
 ID,Title_en,SubTitle_en,CodeFlag,Value,MeaningParameterDescription_en,Note_en,noteIDs,UnitComments_en,Status
-tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 5: sea-surface temperature",0,,Interface sea-surface temperature,"(see Note 1)",106,K,Operational
-tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 5: sea-surface temperature",1,,Skin sea-surface temperature,(see Note 2),82,K,Operational
-tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 5: sea-surface temperature",2,,Sub-skin sea-surface temperature,"(see Note 3)",81,K,Operational
-tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 5: sea-surface temperature",3,,Foundation sea-surface temperature,(see Note 4),83,K,Operational
+tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 5: sea-surface temperature",0,,Interface sea-surface temperature,"(see Note 1)",CF106,K,Operational
+tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 5: sea-surface temperature",1,,Skin sea-surface temperature,(see Note 2),CF82,K,Operational
+tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 5: sea-surface temperature",2,,Sub-skin sea-surface temperature,"(see Note 3)",CF81,K,Operational
+tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 5: sea-surface temperature",3,,Foundation sea-surface temperature,(see Note 4),CF83,K,Operational
 tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 5: sea-surface temperature",4,,Estimated bias between sea-surface temperature and standard,,,K,Operational
 tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 5: sea-surface temperature",5,,Estimated standard deviation between sea surface temperature and standard,,,K,Operational
 tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 5: sea-surface temperature",6-191,,Reserved,,,,Operational

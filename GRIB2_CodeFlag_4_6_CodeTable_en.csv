@@ -6,9 +6,9 @@ tmp-id,Type of ensemble forecast,,3,,Positively perturbed forecast,,,,Operationa
 tmp-id,Type of ensemble forecast,,4,,Multi-model forecast,,,,Operational
 tmp-id,Type of ensemble forecast,,5,,Unperturbed forecast,,,,Operational
 tmp-id,Type of ensemble forecast,,6,,Perturbed forecast,,,,Operationaal
-tmp-id,Type of ensemble forecast,,7,,Initial conditions perturbations,(see Note 1),160,,Operational
-tmp-id,Type of ensemble forecast,,8,,Model physics perturbations,(see Note 2),165,,Operational
-tmp-id,Type of ensemble forecast,,9,,Initial conditions and model physics perturbations,(see Note 3),161,,Operational
+tmp-id,Type of ensemble forecast,,7,,Initial conditions perturbations,(see Note 1),CF160,,Operational
+tmp-id,Type of ensemble forecast,,8,,Model physics perturbations,(see Note 2),CF165,,Operational
+tmp-id,Type of ensemble forecast,,9,,Initial conditions and model physics perturbations,(see Note 3),CF161,,Operational
 tmp-id,Type of ensemble forecast,,10-191,,Reserved,,,,Operational
 tmp-id,Type of ensemble forecast,,192-254,,Reserved for local use,,,,Operational
 tmp-id,Type of ensemble forecast,,255,,Missing,,,,Operational

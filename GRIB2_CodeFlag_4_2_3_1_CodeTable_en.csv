@@ -25,9 +25,9 @@ tmp-id,Parameter number by product discipline and parameter category,"Product di
 tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 1: quantitative products",23,,Angstrom coefficient,,,,Operational
 tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 1: quantitative products",24,,Cosine of the solar zenith angle,,,Numeric,Operational
 tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 1: quantitative products",25-26,,Reserved,,,,Operational
-tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 1: quantitative products",27,,Bidirectional reflectance factor,(see Note 1),98,Numeric,Operational
+tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 1: quantitative products",27,,Bidirectional reflectance factor,(see Note 1),CF98,Numeric,Operational
 tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 1: quantitative products",28,,Brightness temperature,,,K,Operational
-tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 1: quantitative products",29,,Scaled radiance,(see Note 2),114,Numeric,Operational
+tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 1: quantitative products",29,,Scaled radiance,(see Note 2),CF114,Numeric,Operational
 tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 1: quantitative products",30,,Reflectance in 0.4 micron channel,,,%,Operational
 tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 1: quantitative products",31,,Cloudy reflectance,,,%,Operational
 tmp-id,Parameter number by product discipline and parameter category,"Product discipline 3 - Space products, parameter category 1: quantitative products",32,,Clear reflectance,,,%,Operational

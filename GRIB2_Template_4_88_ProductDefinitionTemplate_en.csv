@@ -19,8 +19,8 @@ tmp-id,analysis or forecast at a horizontal level or in a horizontal layer at a 
 tmp-id,analysis or forecast at a horizontal level or in a horizontal layer at a local time,33,1,Hour of the analysis or forecast used in the processing,,,,,Operational
 tmp-id,analysis or forecast at a horizontal level or in a horizontal layer at a local time,34,1,Minute of the analysis or forecast used in the processing,,,,,Operational
 tmp-id,analysis or forecast at a horizontal level or in a horizontal layer at a local time,35,1,Second of the analysis or forecast used in the processing,,,,,Operational
-tmp-id,analysis or forecast at a horizontal level or in a horizontal layer at a local time,36,1,Indicator of units of forecast time,(see Note and Code table 4.4),70,4.4,,Operational
-tmp-id,analysis or forecast at a horizontal level or in a horizontal layer at a local time,37-40,4,Forecast time,(see Note),70,,,Operational
+tmp-id,analysis or forecast at a horizontal level or in a horizontal layer at a local time,36,1,Indicator of units of forecast time,(see Note and Code table 4.4),T70,4.4,,Operational
+tmp-id,analysis or forecast at a horizontal level or in a horizontal layer at a local time,37-40,4,Forecast time,(see Note),T70,,,Operational
 tmp-id,analysis or forecast at a horizontal level or in a horizontal layer at a local time,41,1,Number of time increments of the forecast used in the processing,,,,,Operational
 tmp-id,analysis or forecast at a horizontal level or in a horizontal layer at a local time,42,1,Indicator of units of time for the time increments,,,,,Operational
 tmp-id,analysis or forecast at a horizontal level or in a horizontal layer at a local time,43-46,4,Time increments between successive forecast times,,,,,Operational

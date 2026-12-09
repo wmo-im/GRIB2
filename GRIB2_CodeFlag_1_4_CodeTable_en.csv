@@ -8,8 +8,8 @@ tmp-id,Type of data,,5,,Control and perturbed forecast products,,,,Operational
 tmp-id,Type of data,,6,,Processed satellite observations,,,,Operational
 tmp-id,Type of data,,7,,Processed radar observations,,,,Operational
 tmp-id,Type of data,,8,,Event probability,,,,Operational
-tmp-id,Type of data,,9,,Experimental data,(see Note 2),157,,Operational
-tmp-id,Type of data,,10,,ML based forecast,(see Note 3),158,,Operational
+tmp-id,Type of data,,9,,Experimental data,(see Note 2),CF157,,Operational
+tmp-id,Type of data,,10,,ML based forecast,(see Note 3),CF158,,Operational
 tmp-id,Type of data,,11,,Multi-model ensemble forecast products,,,,Operational
 tmp-id,Type of data,,12-191,,Reserved,,,,Operational
 tmp-id,Type of data,,192-254,,Reserved for local use,,,,Operational
