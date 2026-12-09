@@ -7,8 +7,8 @@ tmp-id,Hierarchical Equal Area isoLatitude Pixelization grid (HEALPix),22-25,4,S
 tmp-id,Hierarchical Equal Area isoLatitude Pixelization grid (HEALPix),26,1,Scale factor of minor axis of oblate spheroid Earth,,,,,Operational
 tmp-id,Hierarchical Equal Area isoLatitude Pixelization grid (HEALPix),27-30,4,Scaled value of minor axis of oblate spheroid Earth,,,,,Operational
 tmp-id,Hierarchical Equal Area isoLatitude Pixelization grid (HEALPix),31,1,Resolution and component flags,(see Flag table 3.3),,,3.3,Operational
-tmp-id,Hierarchical Equal Area isoLatitude Pixelization grid (HEALPix),32-35,4,nsides - number of sides within a rhomboid shape,(see note 1),197a,,,Operational
-tmp-id,Hierarchical Equal Area isoLatitude Pixelization grid (HEALPix),36-39,4,Lo - Longitude of the centre line of the first rhomboid,(see note 2),197b,,,Operational
+tmp-id,Hierarchical Equal Area isoLatitude Pixelization grid (HEALPix),32-35,4,nsides - number of sides within a rhomboid shape,(see note 1),T166,,,Operational
+tmp-id,Hierarchical Equal Area isoLatitude Pixelization grid (HEALPix),36-39,4,Lo - Longitude of the centre line of the first rhomboid,(see note 2),T167,,,Operational
 tmp-id,Hierarchical Equal Area isoLatitude Pixelization grid (HEALPix),40,1,Grid point position,(see Code table 3.8),,,3.8,Operational
 tmp-id,Hierarchical Equal Area isoLatitude Pixelization grid (HEALPix),41,1,Numbering order,(see Code table 3.12),,,3.12,Operational
 tmp-id,Hierarchical Equal Area isoLatitude Pixelization grid (HEALPix),42,1,Scanning mode,(see Flag table 3.13),,,3.13,Operational

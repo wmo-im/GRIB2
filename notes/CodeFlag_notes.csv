@@ -194,3 +194,5 @@ CF196,"The hygropause is a layer in Earth's atmosphere, just above the tropopaus
 CF197,"Flight levels are encoded dimensionless to avoid confusion. In a template, the following octets for scale factor and scaled value are used to encode the value of the level. For example, flight level FL340 would be 340."
 CF198,"This entry is used with section 4 Templates for derived ensemble products and the index is defined in Code Table 4.101."
 CF199,"The risk category can be locally defined by the centre."
+CFnew1,"Geometric sequence: x_n = x_0 * r^(n-1) with 'x_0' first parameter and 'r' second parameter."
+CFnew2,"Arithmetic sequence: a_n = a_1 + (n-1) d with 'a_1' first parameter and 'd' second parameter."
