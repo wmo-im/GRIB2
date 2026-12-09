@@ -4,7 +4,7 @@ tmp-id,Hovmöller-type grid with no averaging or other statistical processing,11
 tmp-id,Hovmöller-type grid with no averaging or other statistical processing,12,1,Type of generating process,(see Code table 4.3),,4.3,,Experimental
 tmp-id,Hovmöller-type grid with no averaging or other statistical processing,13,1,Background generating process identifier (defined by originating centre),,,,,Experimental
 tmp-id,Hovmöller-type grid with no averaging or other statistical processing,14,1,Analysis or forecast generating process identifier (defined by originating centre),,,,,Experimental
-tmp-id,Hovmöller-type grid with no averaging or other statistical processing,15-16,2,Hours of observational data cut-off after reference time,(see Note 2),33,,,Experimental
+tmp-id,Hovmöller-type grid with no averaging or other statistical processing,15-16,2,Hours of observational data cut-off after reference time,(see Note 2),T33,,,Experimental
 tmp-id,Hovmöller-type grid with no averaging or other statistical processing,17,1,Minutes of observational data cut-off after reference time,,,,,Experimental
 tmp-id,Hovmöller-type grid with no averaging or other statistical processing,18,1,Indicator of unit of time range,(see Code table 4.4),,4.4,,Experimental
 tmp-id,Hovmöller-type grid with no averaging or other statistical processing,19-22,4,Forecast time in units defined by octet 18,,,,,Experimental

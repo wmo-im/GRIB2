@@ -5,9 +5,9 @@ tmp-id,"Satellite product with channel, bandwidth and polarization",12,1,Type of
 tmp-id,"Satellite product with channel, bandwidth and polarization",13,1,Observation generating process identifier (defined by originating centres),,,,,Operational
 tmp-id,"Satellite product with channel, bandwidth and polarization",14,1,Number of contributing spectral bands (NB),,,,,Operational
 tmp-id,"Satellite product with channel, bandwidth and polarization",,,"15- Repeat the following 19 octets for each contributing band (nb = 1, NB)",,,,,Operational
-tmp-id,"Satellite product with channel, bandwidth and polarization",(15+19(nb-1))-(16+19(nb-1)),2,Satellite series of band nb (code table defined by originating/generating centre),(see Note),14,,,Operational
-tmp-id,"Satellite product with channel, bandwidth and polarization",(17+19(nb-1))-(18+19(nb-1)),2,Satellite numbers of band nb (code table defined by originating/generating centre),(see Note),14,,,Operational
-tmp-id,"Satellite product with channel, bandwidth and polarization",(19+19(nb-1))-(20+19(nb-1)),2,Instrument types of band nb (code table defined by originating/generating centre),(see Note),14,,,Operational
+tmp-id,"Satellite product with channel, bandwidth and polarization",(15+19(nb-1))-(16+19(nb-1)),2,Satellite series of band nb (code table defined by originating/generating centre),(see Note),T14,,,Operational
+tmp-id,"Satellite product with channel, bandwidth and polarization",(17+19(nb-1))-(18+19(nb-1)),2,Satellite numbers of band nb (code table defined by originating/generating centre),(see Note),T14,,,Operational
+tmp-id,"Satellite product with channel, bandwidth and polarization",(19+19(nb-1))-(20+19(nb-1)),2,Instrument types of band nb (code table defined by originating/generating centre),(see Note),T14,,,Operational
 tmp-id,"Satellite product with channel, bandwidth and polarization",(21+19(nb-1))-(22+19(nb-1)),2,Channel number,,,,,Operational
 tmp-id,"Satellite product with channel, bandwidth and polarization",(23+19(nb-1)),1,Scale factor of central wave number of band nb,,,,,Operational
 tmp-id,"Satellite product with channel, bandwidth and polarization",(24+19(nb-1))-(27+19(nb-1)),4,Scaled value of central wave number of band nb (units: m-1),,,,,Operational

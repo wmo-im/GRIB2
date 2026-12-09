@@ -8,14 +8,14 @@ tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",26,1,
 tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",27-30,4,Scaled value of minor axis of oblate spheroid Earth,,,,,Operational
 tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",31-34,4,Ni - number of points along a parallel,,,,,Operational
 tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",35-38,4,Nj - number of points along a meridian,,,,,Operational
-tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",39-42,4,Basic angle of the initial production domain,(see Note 1),9,,,Operational
-tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",43-46,4,"Subdivisions of basic angle used to define extreme longitudes and latitudes, and direction increments",(see Note 1),9,,,Operational
-tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",47-50,4,La1 - latitude of first grid point,(see Note 1),9,,,Operational
+tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",39-42,4,Basic angle of the initial production domain,(see Note 1),T9,,,Operational
+tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",43-46,4,"Subdivisions of basic angle used to define extreme longitudes and latitudes, and direction increments",(see Note 1),T9,,,Operational
+tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",47-50,4,La1 - latitude of first grid point,(see Note 1),T9,,,Operational
 tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",51-54,4,Lo1 - longitude of first grid point,(see Note 1),,,,Operational
 tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",55,1,Resolution and component flags,(see Flag table 3.3),,,3.3,Operational
-tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",56-59,4,La2 - latitude of last grid point,(see Note 1),9,,,Operational
-tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",60-63,4,Lo2 - longitude of last grid point,(see Note 1),9,,,Operational
-tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",64-67,4,Di - i direction increment,(see Notes 1 and 5),"9,45",,,Operational
-tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",68-71,4,Dj - j direction increment,(see Notes 1 and 5),"9,45",,,Operational
+tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",56-59,4,La2 - latitude of last grid point,(see Note 1),T9,,,Operational
+tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",60-63,4,Lo2 - longitude of last grid point,(see Note 1),T9,,,Operational
+tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",64-67,4,Di - i direction increment,(see Notes 1 and 5),"T9,T45",,,Operational
+tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",68-71,4,Dj - j direction increment,(see Notes 1 and 5),"T9,T45",,,Operational
 tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",72,1,Scanning mode,(see Flag table 3.4),,,3.4,Operational
-tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",73-nn,,List of number of points along each meridian or parallel,"(see Notes 2, 3 and 7)","4,15,124",,,Operational
+tmp-id,"latitude/longitude (or equidistant cylindrical, or Plate Carrée)",73-nn,,List of number of points along each meridian or parallel,"(see Notes 2, 3 and 7)","T4,T15,T124",,,Operational

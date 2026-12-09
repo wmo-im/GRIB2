@@ -13,6 +13,6 @@ tmp-id,Lambert azimuthal equal area projection,43-46,4,Lo1 - longitude of first 
 tmp-id,Lambert azimuthal equal area projection,47-50,4,Standard parallel,,,,,Operational
 tmp-id,Lambert azimuthal equal area projection,51-54,4,Central longitude,,,,,Operational
 tmp-id,Lambert azimuthal equal area projection,55,1,Resolution and component flags,(see Flag table 3.3),,,3.3,Operational
-tmp-id,Lambert azimuthal equal area projection,56-59,4,Dx - x-direction grid length,(see Note),29,,,Operational
-tmp-id,Lambert azimuthal equal area projection,60-63,4,Dy - y-direction grid length,(see Note),29,,,Operational
+tmp-id,Lambert azimuthal equal area projection,56-59,4,Dx - x-direction grid length,(see Note),T29,,,Operational
+tmp-id,Lambert azimuthal equal area projection,60-63,4,Dy - y-direction grid length,(see Note),T29,,,Operational
 tmp-id,Lambert azimuthal equal area projection,64,1,Scanning mode,(see Flag table 3.4),,,,Operational

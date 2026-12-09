@@ -4,7 +4,7 @@ tmp-id,Significance of reference time,,1,,Start of forecast,,,,Operational
 tmp-id,Significance of reference time,,2,,Verifying time of forecast,,,,Operational
 tmp-id,Significance of reference time,,3,,Observation time,,,,Operational
 tmp-id,Significance of reference time,,4,,Local time,,,,Operational
-tmp-id,Significance of reference time,,5,,Simulation start,(see Note),150,,Operational
+tmp-id,Significance of reference time,,5,,Simulation start,(see Note),CF150,,Operational
 tmp-id,Significance of reference time,,6,,Start of data assimilation,,,,Operational
 tmp-id,Significance of reference time,,7-191,,Reserved,,,,Operational
 tmp-id,Significance of reference time,,192-254,,Reserved for local use,,,,Operational

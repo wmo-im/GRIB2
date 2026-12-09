@@ -23,7 +23,7 @@ tmp-id,"Individual ensemble forecast, control and perturbed, at a horizontal lev
 tmp-id,"Individual ensemble forecast, control and perturbed, at a horizontal level or in a horizontal layer at a specified local time",37,1,Minute of the forecast used in the processing,,,,,Operational
 tmp-id,"Individual ensemble forecast, control and perturbed, at a horizontal level or in a horizontal layer at a specified local time",38,1,Second of the forecast used in the processing,,,,,Operational
 tmp-id,"Individual ensemble forecast, control and perturbed, at a horizontal level or in a horizontal layer at a specified local time",39,1,Indicator of units of forecast time,(see Code table 4.4),,4.4,,Operational
-tmp-id,"Individual ensemble forecast, control and perturbed, at a horizontal level or in a horizontal layer at a specified local time",40-43,4,Forecast time,(see Note),156,,,Operational
+tmp-id,"Individual ensemble forecast, control and perturbed, at a horizontal level or in a horizontal layer at a specified local time",40-43,4,Forecast time,(see Note),T156,,,Operational
 tmp-id,"Individual ensemble forecast, control and perturbed, at a horizontal level or in a horizontal layer at a specified local time",44,1,Number of time increments of the forecast used in the processing,,,,,Operational
 tmp-id,"Individual ensemble forecast, control and perturbed, at a horizontal level or in a horizontal layer at a specified local time",45,1,Indicator of units of time for the time increments,(see Code table 4.4),,4.4,,Operational
 tmp-id,"Individual ensemble forecast, control and perturbed, at a horizontal level or in a horizontal layer at a specified local time",46-49,4,Time increments between successive forecast times,,,,,Operational

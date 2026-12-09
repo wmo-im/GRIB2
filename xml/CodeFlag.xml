@@ -1341,7 +1341,7 @@
 		<SubTitle_en/>
 		<CodeFlag>5</CodeFlag>
 		<MeaningParameterDescription_en>Earth assumed represented by WGS-84 (as used by ICAO since 1998)</MeaningParameterDescription_en>
-		<UnitComments_en>117</UnitComments_en>
+		<UnitComments_en/>
 		<Status>Operational</Status>
 	</GRIB2_CodeFlag_en>
 	<GRIB2_CodeFlag_en>

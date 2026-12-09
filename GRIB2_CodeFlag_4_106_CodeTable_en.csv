@@ -1,8 +1,8 @@
 ID,Title_en,SubTitle_en,CodeFlag,Value,MeaningParameterDescription_en,Note_en,noteIDs,UnitComments_en,Status
 tmp-id,Radar data quality flags,,0,,Normal operating data,,,,Operational
-tmp-id,Radar data quality flags,,1,,No data,(see Note 1),176,,Operational
-tmp-id,Radar data quality flags,,2,,Undetected,(see Note 2),177,,Operational
-tmp-id,Radar data quality flags,,3,,Implausible data/outliers,(see Note 3),178,,Operational
+tmp-id,Radar data quality flags,,1,,No data,(see Note 1),CF176,,Operational
+tmp-id,Radar data quality flags,,2,,Undetected,(see Note 2),CF177,,Operational
+tmp-id,Radar data quality flags,,3,,Implausible data/outliers,(see Note 3),CF178,,Operational
 tmp-id,Radar data quality flags,,4,,Beam overshooting,,,,Operational
 tmp-id,Radar data quality flags,,5,,Beam blocking,,,,Operational
 tmp-id,Radar data quality flags,,6,,Ground clutter,,,,Operational
